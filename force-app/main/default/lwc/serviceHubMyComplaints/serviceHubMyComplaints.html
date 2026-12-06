@@ -1,0 +1,469 @@
+<template>
+
+    <div class="complaints-page">
+
+        <!-- BREADCRUMB -->
+
+        <div class="breadcrumb">
+            <a href="/ServiceHub/s/">Home</a>
+            <span>/</span>
+            <span>My Complaints</span>
+        </div>
+
+        <!-- PAGE HEADER -->
+
+        <div class="page-header">
+
+            <div>
+                <h1>My Complaints</h1>
+
+                <p>
+                    Manage and track all your submitted complaints.
+                </p>
+            </div>
+
+            <button class="new-complaint-btn"
+                    onclick={handleNewComplaint}>
+
+                <lightning-icon
+                    icon-name="utility:add"
+                    size="x-small">
+                </lightning-icon>
+
+                New Complaint
+
+            </button>
+
+        </div>
+
+        <!-- LOADING STATE -->
+
+        <template lwc:if={isLoading}>
+
+            <div class="loading-container">
+                <lightning-spinner
+                    alternative-text="Loading complaints"
+                    size="medium">
+                </lightning-spinner>
+            </div>
+
+        </template>
+
+        <!-- ERROR STATE -->
+
+        <template lwc:elseif={hasError}>
+
+            <div class="error-container">
+                <h2>Unable to load complaints</h2>
+                <p>Please refresh the page and try again.</p>
+            </div>
+
+        </template>
+
+        <!-- MAIN DASHBOARD -->
+
+        <template lwc:else>
+
+            <!-- SUMMARY CARDS -->
+
+            <div class="summary-grid">
+
+                <div class="summary-card total-card">
+
+                    <lightning-icon
+                        icon-name="utility:record_lookup"
+                        size="small">
+                    </lightning-icon>
+
+                    <h2>{totalComplaints}</h2>
+                    <p>Total Complaints</p>
+
+                </div>
+
+                <div class="summary-card new-card">
+
+                    <lightning-icon
+                        icon-name="utility:clock"
+                        size="small">
+                    </lightning-icon>
+
+                    <h2>{newComplaints}</h2>
+                    <p>New</p>
+
+                </div>
+
+                <div class="summary-card progress-card">
+
+                    <lightning-icon
+                        icon-name="utility:refresh"
+                        size="small">
+                    </lightning-icon>
+
+                    <h2>{inProgressComplaints}</h2>
+                    <p>In Progress</p>
+
+                </div>
+
+                <div class="summary-card resolved-card">
+
+                    <lightning-icon
+                        icon-name="utility:success"
+                        size="small">
+                    </lightning-icon>
+
+                    <h2>{resolvedComplaints}</h2>
+                    <p>Resolved</p>
+
+                </div>
+
+            </div>
+
+            <!-- COMPLAINT HISTORY -->
+
+            <div class="history-panel">
+
+                <div class="history-heading">
+                    <h2>Complaint History</h2>
+                    <p>View and monitor your complaint records.</p>
+                </div>
+
+                <!-- SEARCH AND FILTER -->
+
+                <div class="filter-bar">
+
+                    <div class="search-container">
+
+                        <lightning-icon
+                            icon-name="utility:search"
+                            size="small">
+                        </lightning-icon>
+
+                        <input
+                            type="search"
+                            aria-label="Search complaints"
+                            placeholder="Search by complaint number or subject..."
+                            value={searchTerm}
+                            oninput={handleSearch}/>
+
+                    </div>
+
+                    <div class="filter-container">
+
+                        <select
+                            aria-label="Filter by status"
+                            value={selectedStatus}
+                            onchange={handleStatusChange}>
+
+                            <option value="All">
+                                All Statuses
+                            </option>
+
+                            <template for:each={statusOptions}
+                                      for:item="status">
+
+                                <option key={status}
+                                        value={status}>
+                                    {status}
+                                </option>
+
+                            </template>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+                <!-- STATUS TABS -->
+
+                <div class="status-tabs">
+
+                    <template for:each={statusTabs}
+                              for:item="tab">
+
+                        <button
+                            key={tab.value}
+                            class={tab.cssClass}
+                            data-status={tab.value}
+                            onclick={handleTabClick}>
+
+                            {tab.label}
+
+                        </button>
+
+                    </template>
+
+                </div>
+
+                <!-- COMPLAINT TABLE -->
+
+                <template lwc:if={hasComplaints}>
+
+                    <div class="table-container">
+
+                        <table class="complaints-table">
+
+                            <thead>
+                                <tr>
+                                    <th>Case ID</th>
+                                    <th>Subject</th>
+                                    <th>Status</th>
+                                    <th>Priority</th>
+                                    <th>Submitted On</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <template for:each={paginatedComplaints}
+                                          for:item="complaint">
+
+                                    <tr key={complaint.Id}>
+
+                                        <td class="case-number">
+                                            #{complaint.CaseNumber}
+                                        </td>
+
+                                        <td class="subject">
+                                            {complaint.Subject}
+                                        </td>
+
+                                        <td>
+                                            <span class={complaint.statusClass}>
+                                                {complaint.Status}
+                                            </span>
+                                        </td>
+
+                                        <td>
+                                            <span class={complaint.priorityClass}>
+                                                {complaint.Priority}
+                                            </span>
+                                        </td>
+
+                                        <td class="date-column">
+                                            {complaint.formattedDate}
+                                        </td>
+
+                                        <td>
+
+                                            <button
+                                                class="view-btn"
+                                                data-id={complaint.Id}
+                                                onclick={handleViewComplaint}>
+
+                                                View &#8594;
+
+                                            </button>
+
+                                        </td>
+
+                                    </tr>
+
+                                </template>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                    <!-- PAGINATION -->
+
+                    <div class="pagination">
+
+                        <p>{paginationText}</p>
+
+                        <div class="pagination-controls">
+
+                            <button
+                                class="page-btn"
+                                aria-label="Previous page"
+                                onclick={handlePrevious}
+                                disabled={isFirstPage}>
+
+                                &#10094;
+
+                            </button>
+
+                            <span class="current-page">
+                                {currentPage}
+                            </span>
+
+                            <button
+                                class="page-btn"
+                                aria-label="Next page"
+                                onclick={handleNext}
+                                disabled={isLastPage}>
+
+                                &#10095;
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </template>
+
+                <!-- EMPTY STATE -->
+
+                <template lwc:else>
+
+                    <div class="empty-state">
+
+                        <lightning-icon
+                            icon-name="utility:inbox"
+                            size="large">
+                        </lightning-icon>
+
+                        <h3>No complaints found</h3>
+
+                        <p>
+                            {emptyStateMessage}
+                        </p>
+
+                        <button
+                            class="reset-btn"
+                            onclick={handleResetFilters}>
+
+                            Clear Filters
+
+                        </button>
+
+                    </div>
+
+                </template>
+
+            </div>
+
+        </template>
+
+        <!-- COMPLAINT DETAILS MODAL -->
+
+        <template lwc:if={showModal}>
+
+           <section class="modal-overlay"
+         role="dialog"
+         aria-modal="true"
+         aria-labelledby="complaint-details-heading"
+         onkeydown={handleModalKeydown}>
+
+                <div class="details-modal">
+
+                    <div class="modal-header">
+
+                        <div>
+
+                            <p class="modal-case-number">
+                                #{selectedComplaint.CaseNumber}
+                            </p>
+
+                            <h2 id="complaint-details-heading">
+                                Complaint Details
+                            </h2>
+
+                        </div>
+
+                        <button
+                            class="close-btn"
+                            aria-label="Close complaint details"
+                            onclick={handleCloseModal}>
+
+                            &#10005;
+
+                        </button>
+
+                    </div>
+
+                    <div class="modal-body">
+
+                        <div class="detail-field">
+                            <label>Subject</label>
+                            <p>{selectedComplaint.Subject}</p>
+                        </div>
+
+                        <div class="details-grid">
+
+                            <div class="detail-field">
+                                <label>Status</label>
+                                <span class={selectedComplaint.statusClass}>
+                                    {selectedComplaint.Status}
+                                </span>
+                            </div>
+
+                            <div class="detail-field">
+                                <label>Priority</label>
+                                <span class={selectedComplaint.priorityClass}>
+                                    {selectedComplaint.Priority}
+                                </span>
+                            </div>
+
+                            <div class="detail-field">
+                                <label>Complaint Type</label>
+                                <p>{selectedComplaint.Type}</p>
+                            </div>
+
+                            <div class="detail-field">
+                                <label>Case Reason</label>
+                                <p>{selectedComplaint.Reason}</p>
+                            </div>
+
+                            <div class="detail-field">
+                                <label>Submitted On</label>
+                                <p>{selectedComplaint.formattedDate}</p>
+                            </div>
+
+                            <div class="detail-field">
+                                <label>Last Updated</label>
+                                <p>{selectedComplaint.formattedUpdatedDate}</p>
+                            </div>
+
+                        </div>
+
+                        <div class="detail-field description-field">
+
+                            <label>Description</label>
+
+                            <p>{selectedComplaint.Description}</p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="modal-footer">
+
+                        <button
+                            class="modal-close-btn"
+                            onclick={handleCloseModal}>
+
+                            Close
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </template>
+
+        <!-- PRIVACY MESSAGE -->
+
+        <div class="privacy-message">
+
+            <lightning-icon
+                icon-name="utility:lock"
+                size="x-small">
+            </lightning-icon>
+
+            <span>
+                Your complaints. Your privacy. Our commitment.
+            </span>
+
+        </div>
+
+    </div>
+
+</template>

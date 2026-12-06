@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "ae1e24b1-8f06-4662-9368-03707bc6edf5",
+  "appPageId" : "5a6e06ee-b88b-4bfc-8bb0-6d78106585bd",
+  "configurationTags" : [ ],
+  "devName" : "Feed_Detail",
+  "id" : "a4e395a9-c727-4582-9085-dab536d5159f",
+  "label" : "Feed Detail",
+  "routeType" : "feeditem-generic",
+  "type" : "route",
+  "urlPrefix" : "feed"
+}

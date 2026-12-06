@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "501e957f-88c4-4783-916c-878eccce3161",
+  "appPageId" : "5a6e06ee-b88b-4bfc-8bb0-6d78106585bd",
+  "configurationTags" : [ ],
+  "devName" : "Contact_Support_New__c",
+  "id" : "5c3bc1a6-ec0b-4e48-bee9-eddceade58e3",
+  "label" : "Contact Support New",
+  "pageAccess" : "RequiresLogin",
+  "routeType" : "custom-contact-support-new",
+  "type" : "route",
+  "urlPrefix" : "contact-support"
+}

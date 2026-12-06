@@ -1,0 +1,223 @@
+/* ==============================
+   MAIN THEME LAYOUT
+============================== */
+
+.THIS {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    background: #F5F2E9;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ==============================
+   CUSTOM HEADER
+============================== */
+
+.THIS .sh-header {
+    width: 100%;
+    background: #05120D;
+    color: #FFFFFF;
+    min-height: 64px;
+}
+
+.THIS .sh-header-container {
+    width: 100%;
+    min-height: 64px;
+    padding: 0 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+/* ==============================
+   BRAND NAME
+============================== */
+
+.THIS .sh-brand {
+    font-size: 23px;
+    font-weight: 750;
+    letter-spacing: -0.5px;
+    color: #FFFFFF;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.THIS .sh-brand span {
+    color: #D9A54C;
+}
+
+.THIS .sh-brand:hover {
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+/* ==============================
+   NAVIGATION
+============================== */
+
+.THIS .sh-navigation {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+}
+
+.THIS .sh-nav-link {
+    font-size: 14px;
+    font-weight: 500;
+    color: #FFFFFF;
+    text-decoration: none;
+    white-space: nowrap;
+    position: relative;
+    padding: 20px 0;
+    transition: color 0.2s ease;
+}
+
+.THIS .sh-nav-link:hover {
+    color: #D9A54C;
+    text-decoration: none;
+}
+
+.THIS .sh-nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 12px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #D9A54C;
+    transition: width 0.2s ease;
+}
+
+.THIS .sh-nav-link:hover::after {
+    width: 100%;
+}
+
+/* ==============================
+   NOTIFICATIONS AND PROFILE
+============================== */
+
+.THIS .sh-notifications,
+.THIS .sh-profile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #FFFFFF;
+    flex-shrink: 0;
+}
+
+.THIS .sh-notifications lightning-icon,
+.THIS .sh-profile lightning-icon {
+    --slds-c-icon-color-foreground-default: #FFFFFF;
+}
+
+/* ==============================
+   FULL-WIDTH CONTENT AREA
+============================== */
+
+.THIS .sh-main-content {
+    flex: 1;
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    padding: 0;
+    margin: 0;
+    background: #F5F2E9;
+    box-sizing: border-box;
+}
+
+/* ==============================
+   CUSTOM FOOTER
+============================== */
+
+.THIS .sh-footer {
+    width: 100%;
+    background: #05120D;
+    color: #FFFFFF;
+    padding: 14px 20px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.THIS .sh-footer p {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+/* ==============================
+   ACCESSIBILITY
+============================== */
+
+.THIS a:focus-visible {
+    outline: 2px solid #D9A54C;
+    outline-offset: 5px;
+    border-radius: 2px;
+}
+
+/* ==============================
+   TABLET RESPONSIVENESS
+============================== */
+
+@media (max-width: 1024px) {
+
+    .THIS .sh-header-container {
+        padding: 0 22px;
+    }
+
+    .THIS .sh-navigation {
+        gap: 18px;
+    }
+
+    .THIS .sh-brand {
+        font-size: 21px;
+    }
+}
+
+/* ==============================
+   MOBILE RESPONSIVENESS
+============================== */
+
+@media (max-width: 768px) {
+
+    .THIS .sh-header-container {
+        flex-direction: column;
+        align-items: center;
+        padding: 14px 16px;
+        gap: 10px;
+    }
+
+    .THIS .sh-navigation {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+
+    .THIS .sh-brand {
+        font-size: 22px;
+    }
+
+    .THIS .sh-nav-link {
+        font-size: 12px;
+        padding: 8px 0;
+    }
+
+    .THIS .sh-nav-link::after {
+        bottom: 2px;
+    }
+
+    .THIS .sh-footer {
+        padding: 12px;
+    }
+
+    .THIS .sh-footer p {
+        font-size: 11px;
+    }
+}

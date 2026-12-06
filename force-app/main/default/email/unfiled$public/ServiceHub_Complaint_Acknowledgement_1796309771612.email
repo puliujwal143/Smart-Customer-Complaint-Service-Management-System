@@ -1,0 +1,76 @@
+<html>
+<head>
+	<title>ServiceHub - Complaint Acknowledgement</title>
+</head>
+<body style="height:auto; min-height:auto; margin:0; padding:20px; background-color:#F5F2E9; font-family:Arial,sans-serif;">
+<div style="max-width:600px; margin:0 auto; background-color:#FCFAF6; border:1px solid #DEDCD2; border-radius:12px; overflow:hidden;">
+<div style="background-color:#05120D; padding:28px; text-align:center; color:#FFFFFF;">
+<h1 style="margin:0; font-size:30px; color:#FFFFFF;">Service<span style="color:#D9A54C;">Hub</span></h1>
+
+<p style="margin:10px 0 0; font-size:12px; letter-spacing:2px; color:#C5C9BE;">CONNECT. RESOLVE. DELIVER.</p>
+</div>
+
+<div style="padding:28px; background-color:#FCFAF6;">
+<h2 style="color:#05120D; font-size:22px; margin-top:0;">Complaint Received Successfully!</h2>
+
+<div style="width:60px; height:4px; background-color:#995F02; margin-bottom:22px;">&nbsp;</div>
+
+<p style="color:#626552; font-size:15px;">Dear Valued Customer,</p>
+
+<p style="color:#626552; font-size:14px; line-height:1.8;">Thank you for contacting ServiceHub. Your complaint has been successfully registered and will be reviewed by our support team.</p>
+
+<div style="background-color:#E5E5D8; border:1px solid #DEDCD2; border-radius:8px; padding:20px; margin:24px 0;">
+<h3 style="color:#05120D; font-size:18px; margin:0 0 18px;">Complaint Summary</h3>
+
+<table style="width:100%; border-collapse:collapse; font-size:14px; color:#24362B;">
+	
+		<tr>
+			<td style="padding:12px 5px; border-bottom:1px solid #DEDCD2; width:35%;"><strong>Case Number</strong></td>
+			<td style="padding:12px 5px; border-bottom:1px solid #DEDCD2; color:#995F02;"><strong>{{{Case.CaseNumber}}}</strong></td>
+		</tr>
+		<tr>
+			<td style="padding:12px 5px; border-bottom:1px solid #DEDCD2;"><strong>Subject</strong></td>
+			<td style="padding:12px 5px; border-bottom:1px solid #DEDCD2;">{{{Case.Subject}}}</td>
+		</tr>
+		<tr>
+			<td style="padding:12px 5px; border-bottom:1px solid #DEDCD2;"><strong>Status</strong></td>
+			<td style="padding:12px 5px; border-bottom:1px solid #DEDCD2;">{{{Case.Status}}}</td>
+		</tr>
+		<tr>
+			<td style="padding:12px 5px;"><strong>Priority</strong></td>
+			<td style="padding:12px 5px;">{{{Case.Priority}}}</td>
+		</tr>
+	
+</table>
+</div>
+
+<h3 style="color:#05120D; font-size:17px;">What Happens Next?</h3>
+
+<p style="color:#626552; font-size:14px; line-height:1.8;">Our support team will review your complaint and take the necessary action. You will receive updates as your complaint progresses.</p>
+
+<p style="color:#626552; font-size:14px; line-height:1.8;">Please keep your case number for future reference. You can track the current status of your complaint through the ServiceHub customer portal.</p>
+
+<div style="text-align:center; margin:30px 0;"><a href="https://your-site.example.com/ServiceHub/s/track-complaint" style="display:inline-block; background-color:#995F02; color:#FFFFFF; padding:14px 28px; text-decoration:none; border-radius:6px; font-size:14px; font-weight:bold;">Track Your Complaint </a></div>
+
+<div style="background-color:#F5F2E9; border-left:4px solid #995F02; padding:15px; margin:25px 0;">
+<h4 style="color:#05120D; margin:0 0 8px;">Need Additional Assistance?</h4>
+
+<p style="color:#626552; font-size:13px; line-height:1.7; margin:0;">Visit our <a href="https://your-site.example.com/ServiceHub/s/faq" style="color:#995F02;"> FAQ </a> or <a href="https://your-site.example.com/ServiceHub/s/contact-support" style="color:#995F02;"> Contact Support </a> page for further assistance.</p>
+</div>
+
+<p style="color:#626552; font-size:14px; line-height:1.7;">Thank you for your patience and trust in ServiceHub.</p>
+
+<p style="color:#05120D; font-size:14px; line-height:1.7;">Regards,<br />
+<strong>ServiceHub Support Team</strong></p>
+</div>
+
+<div style="background-color:#05120D; padding:22px; text-align:center;">
+<p style="color:#D9A54C; font-size:16px; font-weight:bold; margin:0 0 10px;">Your Satisfaction Matters</p>
+
+<p style="color:#C5C9BE; font-size:12px; line-height:1.7; margin:0;">ServiceHub | Customer Complaint Management System</p>
+
+<p style="color:#C5C9BE; font-size:11px; line-height:1.7; margin:12px 0 0;">This is an automated notification. Please use the ServiceHub portal for further assistance.</p>
+</div>
+</div>
+</body>
+</html>

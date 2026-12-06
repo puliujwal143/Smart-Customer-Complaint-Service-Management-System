@@ -1,0 +1,55 @@
+{
+  "appPageId" : "5a6e06ee-b88b-4bfc-8bb0-6d78106585bd",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "a20688f2-c309-498a-b19b-95f8e15bc936",
+  "label" : "Case List",
+  "regions" : [ {
+    "id" : "854eee89-cf5a-45ed-8375-0d4f5fe5457c",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "richTextValue" : "<div style=\"background:#F2F7FC;\n            border:1px solid #D4E3F5;\n            border-radius:12px;\n            padding:28px 24px;\n            margin-bottom:20px;\">\n\n    <h1 style=\"color:#082B58;\n               font-size:28px;\n               font-weight:700;\n               margin:0 0 10px 0;\">\n        My Complaints\n    </h1>\n\n    <p style=\"color:#64748B;\n              font-size:15px;\n              line-height:1.6;\n              margin:0;\">\n        View your submitted complaints, monitor their\n        progress, and stay updated on their resolution.\n    </p>\n\n    <p style=\"color:#0070D2;\n              font-size:14px;\n              font-weight:600;\n              margin:12px 0 0 0;\">\n        Your concerns. Our commitment.\n    </p>\n\n</div>"
+      },
+      "componentName" : "forceCommunity:htmlBlock",
+      "id" : "3144d130-978c-44d9-a261-f7a6ced3b0ae",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "enableInlineEdit" : false,
+        "filterName" : "ServiceHub_My_Complaints",
+        "layout" : "FULL",
+        "pageSize" : 25,
+        "scope" : "Case",
+        "showActionBar" : false,
+        "showChartsPanel" : false,
+        "showDisplay" : "showall",
+        "showFilterPanel" : false,
+        "showImageIcon" : false,
+        "showManualRefreshButton" : true,
+        "showObjectName" : false,
+        "showPinnedList" : false,
+        "showSearchBar" : true
+      },
+      "componentName" : "forceCommunity:objectHome",
+      "id" : "99330772-2e1d-408b-b780-e63d909b188f",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "acc15170-f068-43da-acc9-d463f55c5f92",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "1aae0517-f6b5-4444-a835-6b6cf9f0c96f",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "XE1i3BI7cR1wtDVBNRsv74gGbqwxGy",
+  "type" : "view",
+  "viewType" : "list-500"
+}

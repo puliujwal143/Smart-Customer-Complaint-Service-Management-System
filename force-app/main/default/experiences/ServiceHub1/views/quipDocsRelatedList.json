@@ -1,0 +1,33 @@
+{
+  "appPageId" : "5a6e06ee-b88b-4bfc-8bb0-6d78106585bd",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "f5e433d0-ec65-48a3-891e-46246a0bdc75",
+  "label" : "Quip Docs Related List",
+  "regions" : [ {
+    "id" : "c4d1b0a4-c550-48e1-a8cb-6f34636b29f1",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "parentRecordId" : "{!recordId}"
+      },
+      "componentName" : "forceCommunity:relatedQuipItemsView",
+      "id" : "a21576c9-8875-4293-bd7c-edc933ee7821",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "636d5df9-d6f0-4161-a2f7-e23f94802afc",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "eca1c4ca-bca1-4ee2-a2c7-d087e80427a1",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "extrelated-quip"
+}

@@ -1,0 +1,18 @@
+.THIS {
+    width: 100%;
+    min-height: 100vh;
+    background: #F5F2E9;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.THIS .login-content {
+    display: block;
+    width: 100%;
+    max-width: none;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}

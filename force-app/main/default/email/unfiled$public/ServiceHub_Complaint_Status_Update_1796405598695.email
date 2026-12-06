@@ -1,0 +1,102 @@
+<html>
+<head>
+	<title></title>
+</head>
+<body style="margin:0; padding:0; background-color:#F5F2E9; font-family:Arial, Helvetica, sans-serif; height:auto; min-height:auto;">
+<table cellpadding="0" cellspacing="0" style="background-color:#F5F2E9;" width="100%">
+	
+		<tr>
+			<td align="center" style="padding:30px 15px;">
+			<table cellpadding="0" cellspacing="0" style="max-width:600px; background-color:#FCFAF6; border:1px solid #DEDCD2; border-radius:12px; overflow:hidden;" width="100%">
+				<!-- HEADER -->
+					<tr>
+						<td style="background-color:#05120D; padding:28px 30px;">
+						<h1 style="margin:0; color:#FFFFFF; font-size:28px;">Service<span style="color:#D9A54C;">Hub</span></h1>
+
+						<p style="margin:8px 0 0; color:#C5C9BE; font-size:13px;">Your concerns. Our commitment.</p>
+						</td>
+					</tr>
+					<!-- MAIN CONTENT -->
+					<tr>
+						<td style="padding:30px;">
+						<p style="margin:0 0 10px; color:#995F02; font-size:11px; font-weight:bold; letter-spacing:2px;">COMPLAINT UPDATE</p>
+
+						<h2 style="margin:0; color:#05120D; font-size:25px;">Your Complaint Has Been Updated!</h2>
+
+						<div style="width:55px; height:4px; background-color:#995F02; margin:14px 0 24px; border-radius:4px;">&nbsp;</div>
+
+						<p style="font-size:14px; color:#24362B; line-height:1.7;">Dear Customer,</p>
+
+						<p style="font-size:14px; color:#24362B; line-height:1.7;">We would like to inform you that the status or priority of your complaint has been updated by our ServiceHub support team.</p>
+
+						<p style="font-size:14px; color:#24362B; line-height:1.7;">Please find your latest complaint details below.</p>
+						<!-- COMPLAINT SUMMARY -->
+
+						<table cellpadding="0" cellspacing="0" style="background-color:#E5E5D8; border:1px solid #C5C9BE; border-radius:10px; margin:24px 0;" width="100%">
+							
+								<tr>
+									<td colspan="2" style="padding:18px 20px; color:#05120D; font-size:17px; font-weight:bold; border-bottom:1px solid #C5C9BE;">Complaint Summary</td>
+								</tr>
+								<!-- COMPLAINT NUMBER -->
+								<tr>
+									<td style="padding:15px 20px; color:#24362B; font-size:13px; border-bottom:1px solid #C5C9BE;" width="40%">Complaint Number</td>
+									<td style="padding:15px 20px; color:#05120D; font-size:14px; font-weight:bold; border-bottom:1px solid #C5C9BE;">{{{Case.CaseNumber}}}</td>
+								</tr>
+								<!-- SUBJECT -->
+								<tr>
+									<td style="padding:15px 20px; color:#24362B; font-size:13px; border-bottom:1px solid #C5C9BE;">Subject</td>
+									<td style="padding:15px 20px; color:#05120D; font-size:14px; font-weight:bold; border-bottom:1px solid #C5C9BE;">{{{Case.Subject}}}</td>
+								</tr>
+								<!-- CURRENT STATUS -->
+								<tr>
+									<td style="padding:15px 20px; color:#24362B; font-size:13px; border-bottom:1px solid #C5C9BE;">Current Status</td>
+									<td style="padding:15px 20px; border-bottom:1px solid #C5C9BE;"><span style="display:inline-block; background-color:#24362B; color:#FFFFFF; padding:7px 13px; border-radius:6px; font-size:13px; font-weight:bold;">{{{Case.Status}}} </span></td>
+								</tr>
+								<!-- CURRENT PRIORITY -->
+								<tr>
+									<td style="padding:15px 20px; color:#24362B; font-size:13px;">Current Priority</td>
+									<td style="padding:15px 20px;"><span style="display:inline-block; background-color:#995F02; color:#FFFFFF; padding:7px 13px; border-radius:6px; font-size:13px; font-weight:bold;">{{{Case.Priority}}} </span></td>
+								</tr>
+							
+						</table>
+						<!-- NEXT STEPS -->
+
+						<h3 style="color:#05120D; font-size:17px; margin:24px 0 10px;">What's Next?</h3>
+
+						<p style="font-size:14px; color:#24362B; line-height:1.7;">You can view the latest status, priority and details of your complaint at any time through the ServiceHub customer portal.</p>
+						<!-- TRACK COMPLAINT BUTTON -->
+
+						<table cellpadding="0" cellspacing="0" width="100%">
+							
+								<tr>
+									<td align="center" style="padding:20px 0 28px;"><a href="https://your-site.example.com/ServiceHub/s/track-complaint" style="display:inline-block; background-color:#995F02; color:#FFFFFF; text-decoration:none; font-size:14px; font-weight:bold; padding:15px 30px; border-radius:7px;">Track Your Complaint → </a></td>
+								</tr>
+							
+						</table>
+						<!-- CLOSING MESSAGE -->
+
+						<p style="font-size:14px; color:#24362B; line-height:1.7;">Thank you for your patience and for trusting ServiceHub.</p>
+
+						<p style="margin:22px 0 0; font-size:14px; color:#24362B;">Best regards,</p>
+
+						<p style="margin:6px 0 0; color:#05120D; font-size:15px; font-weight:bold;">ServiceHub Support Team</p>
+						</td>
+					</tr>
+					<!-- FOOTER -->
+					<tr>
+						<td align="center" style="background-color:#F5F2E9; border-top:1px solid #DEDCD2; padding:22px;">
+						<p style="margin:0 0 10px; color:#05120D; font-size:11px; font-weight:bold; letter-spacing:2px;">CONNECT. RESOLVE. DELIVER.</p>
+
+						<p style="margin:0 0 8px; color:#24362B; font-size:11px; line-height:1.6;">This is an automated notification from ServiceHub.</p>
+
+						<p style="margin:0; color:#24362B; font-size:11px;">© 2026 ServiceHub. All rights reserved.</p>
+						</td>
+					</tr>
+				
+			</table>
+			</td>
+		</tr>
+	
+</table>
+</body>
+</html>

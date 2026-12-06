@@ -1,0 +1,15 @@
+<aura:component
+    implements="forceCommunity:themeLayout"
+    access="global">
+
+    <div class="servicehub-login-layout">
+
+        <div class="login-content">
+
+            {!v.body}
+
+        </div>
+
+    </div>
+
+</aura:component>

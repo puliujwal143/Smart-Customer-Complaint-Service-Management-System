@@ -1,0 +1,115 @@
+<aura:component implements="forceCommunity:themeLayout" access="global">
+
+    <div class="check-email-page">
+
+        <div class="check-email-container">
+
+            <!-- Left Branding Panel -->
+            <div class="branding-panel">
+
+                <div class="brand-name">
+                    Service<span>Hub</span>
+                </div>
+
+                <div class="brand-heading">
+                    You're one step closer.
+                </div>
+
+                <div class="brand-description">
+                    Secure access to your account and a
+                    better customer support experience.
+                </div>
+
+                <div class="features">
+
+                    <div class="feature-item">
+                        <span class="feature-icon">&#10003;</span>
+                        <span>Secure email verification</span>
+                    </div>
+
+                    <div class="feature-item">
+                        <span class="feature-icon">&#10003;</span>
+                        <span>Protected account access</span>
+                    </div>
+
+                    <div class="feature-item">
+                        <span class="feature-icon">&#10003;</span>
+                        <span>Dedicated customer support</span>
+                    </div>
+
+                </div>
+
+                <div class="brand-tagline">
+                    CONNECT. RESOLVE. DELIVER.
+                </div>
+
+            </div>
+
+            <!-- Right Email Confirmation Panel -->
+            <div class="confirmation-panel">
+
+                <div class="email-icon">
+                    <lightning:icon
+                        iconName="utility:email"
+                        size="large"
+                        alternativeText="Check Your Email"/>
+                </div>
+
+                <div class="welcome-heading">
+                    Check Your Email
+                </div>
+
+                <div class="welcome-description">
+                    Check your registered email address for
+                    instructions to access or reset your
+                    account password.
+                </div>
+
+                <!-- Email Help Box -->
+                <div class="help-box">
+
+                    <div class="help-icon">
+                        <lightning:icon
+                            iconName="utility:info"
+                            size="small"
+                            alternativeText="Information"/>
+                    </div>
+
+                    <div class="help-content">
+
+                        <div class="help-heading">
+                            Can't find the email?
+                        </div>
+
+                        <div class="help-description">
+                            Check your spam or junk folder
+                            and allow a few minutes for delivery.
+                            If you still need help, contact
+                            your administrator.
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Existing Salesforce Page Content -->
+                <div class="confirmation-content">
+                    {!v.body}
+                </div>
+
+                <div class="security-message">
+                    &#128274; Secure Customer Portal
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <div class="check-email-footer">
+            &#169; 2026 ServiceHub. All rights reserved.
+        </div>
+
+    </div>
+
+</aura:component>

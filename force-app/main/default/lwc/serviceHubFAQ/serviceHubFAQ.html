@@ -1,0 +1,166 @@
+<template>
+    <div class="faq-container">
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <span class="hero-label">
+                SERVICEHUB HELP CENTER
+            </span>
+
+            <h1>How can we help you?</h1>
+
+            <p>
+                Find answers to your questions and get
+                the support you need.
+            </p>
+
+            <div class="search-box">
+                <lightning-icon
+                    icon-name="utility:search"
+                    size="small">
+                </lightning-icon>
+
+                <input
+                    type="search"
+                    placeholder="Search for a question..."
+                    aria-label="Search frequently asked questions"
+                    value={searchTerm}
+                    oninput={handleSearch}
+                />
+            </div>
+        </section>
+
+        <!-- Category Filters -->
+        <section class="categories">
+            <template for:each={categories} for:item="category">
+                <button
+                    key={category.id}
+                    class={category.cssClass}
+                    data-category={category.id}
+                    aria-pressed={category.selected}
+                    onclick={handleCategory}>
+
+                    <lightning-icon
+                        icon-name={category.icon}
+                        size="medium">
+                    </lightning-icon>
+
+                    <span>{category.label}</span>
+
+                </button>
+            </template>
+        </section>
+
+        <!-- FAQ Heading -->
+        <div class="section-heading">
+            <div>
+                <h2>Frequently Asked Questions</h2>
+                <p>Everything you need to know about ServiceHub.</p>
+            </div>
+
+            <span class="question-count">
+                {questionCount} Questions
+            </span>
+        </div>
+
+        <!-- FAQ Accordion -->
+        <section class="faq-list">
+
+            <template if:true={hasResults}>
+
+                <template for:each={filteredFAQs} for:item="faq">
+
+                    <article key={faq.id} class={faq.cssClass}>
+
+                        <button
+                            class="question-button"
+                            data-id={faq.id}
+                            aria-expanded={faq.isOpen}
+                            onclick={toggleFAQ}>
+
+                            <span class="question-icon">
+                                <lightning-icon
+                                    icon-name="utility:question"
+                                    size="small">
+                                </lightning-icon>
+                            </span>
+
+                            <span class="question-text">
+                                {faq.question}
+                            </span>
+
+                            <lightning-icon
+                                icon-name={faq.chevron}
+                                size="x-small">
+                            </lightning-icon>
+
+                        </button>
+
+                        <template if:true={faq.isOpen}>
+                            <div class="answer">
+                                <p>{faq.answer}</p>
+                            </div>
+                        </template>
+
+                    </article>
+
+                </template>
+
+            </template>
+
+            <!-- No Results -->
+            <template if:false={hasResults}>
+
+                <div class="empty-state">
+
+                    <lightning-icon
+                        icon-name="utility:search"
+                        size="large">
+                    </lightning-icon>
+
+                    <h3>No questions found</h3>
+
+                    <p>
+                        Try a different keyword or select
+                        another category.
+                    </p>
+
+                    <button
+                        class="reset-button"
+                        onclick={resetFilters}>
+                        View All Questions
+                    </button>
+
+                </div>
+
+            </template>
+
+        </section>
+
+        <!-- Support Banner -->
+        <section class="support-banner">
+
+            <div class="support-icon">
+                <lightning-icon
+                    icon-name="utility:call"
+                    size="medium">
+                </lightning-icon>
+            </div>
+
+            <div class="support-content">
+                <h3>Still need help?</h3>
+                <p>
+                    Our support team is here to assist you.
+                </p>
+            </div>
+
+            <button
+                class="support-button"
+                onclick={navigateToSupport}>
+                Contact Support
+            </button>
+
+        </section>
+
+    </div>
+</template>

@@ -1,0 +1,83 @@
+<aura:component implements="forceCommunity:themeLayout" access="global">
+
+    <div class="register-page">
+
+        <div class="register-container">
+
+            <!-- Left Branding Panel -->
+            <div class="branding-panel">
+
+                <div class="brand-name">
+                    Service<span>Hub</span>
+                </div>
+
+                <div class="brand-heading">
+                    Your journey to better support starts here.
+                </div>
+
+                <div class="brand-description">
+                    Create your account and experience seamless complaint management.
+                </div>
+
+                <div class="features">
+
+                    <div class="feature-item">
+                        <span class="feature-icon">&#10003;</span>
+                        <span>Submit complaints effortlessly</span>
+                    </div>
+
+                    <div class="feature-item">
+                        <span class="feature-icon">&#10003;</span>
+                        <span>Track progress in real time</span>
+                    </div>
+
+                    <div class="feature-item">
+                        <span class="feature-icon">&#10003;</span>
+                        <span>Receive instant updates</span>
+                    </div>
+
+                    <div class="feature-item">
+                        <span class="feature-icon">&#10003;</span>
+                        <span>Dedicated customer support</span>
+                    </div>
+
+                </div>
+
+                <div class="brand-tagline">
+                    CONNECT. RESOLVE. DELIVER.
+                </div>
+
+            </div>
+
+            <!-- Right Registration Panel -->
+            <div class="form-panel">
+
+                <div class="welcome-heading">
+                    Create an Account
+                </div>
+
+                <div class="welcome-description">
+                    Join ServiceHub to get started.
+                </div>
+
+                <!-- Native Salesforce Registration Components -->
+                <div class="registration-content">
+                    {!v.body}
+                </div>
+
+                <div class="security-message">
+                    &#128274; Secure Customer Portal
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <div class="register-footer">
+            &#169; 2026 ServiceHub. All rights reserved.
+        </div>
+
+    </div>
+
+</aura:component>

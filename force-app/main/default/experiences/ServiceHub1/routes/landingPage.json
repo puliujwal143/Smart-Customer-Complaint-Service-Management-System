@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "36fc449d-6e03-4711-a29e-f609486bb6fd",
+  "appPageId" : "5a6e06ee-b88b-4bfc-8bb0-6d78106585bd",
+  "configurationTags" : [ ],
+  "devName" : "Landing_Page__c",
+  "id" : "910823c5-e4e6-4faa-ae18-f30ae15237aa",
+  "label" : "Landing Page",
+  "pageAccess" : "Public",
+  "routeType" : "custom-landing-page",
+  "type" : "route",
+  "urlPrefix" : "landing-page"
+}

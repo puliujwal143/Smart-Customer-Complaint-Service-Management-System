@@ -1,0 +1,320 @@
+/* ==============================
+   PROFILE WRAPPER
+============================== */
+
+:host {
+    display: inline-block;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.profile-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+/* ==============================
+   PROFILE TRIGGER BUTTON
+============================== */
+
+.profile-trigger {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 10px;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #FFFFFF;
+    position: relative;
+    z-index: 1002;
+    transition: all 0.2s ease;
+}
+
+.profile-trigger:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(217, 165, 76, 0.35);
+}
+
+/* ==============================
+   PROFILE AVATAR
+============================== */
+
+.profile-avatar {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    border-radius: 50%;
+    background: #D9A54C;
+    color: #05120D;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+/* ==============================
+   CUSTOMER NAME
+============================== */
+
+.profile-name {
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 500;
+    max-width: 180px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* ==============================
+   DROPDOWN ARROW
+============================== */
+
+.profile-arrow {
+    --slds-c-icon-color-foreground-default: #D9A54C;
+    transition: transform 0.2s ease;
+    flex-shrink: 0;
+}
+
+.arrow-open {
+    transform: rotate(180deg);
+}
+
+/* ==============================
+   OUTSIDE CLICK BACKDROP
+============================== */
+
+.dropdown-backdrop {
+    position: fixed;
+    inset: 0;
+    background: transparent;
+    z-index: 1000;
+}
+
+/* ==============================
+   DROPDOWN CONTAINER
+============================== */
+
+.profile-dropdown {
+    position: absolute;
+    top: calc(100% + 12px);
+    right: 0;
+    width: 270px;
+    background: #FFFFFF;
+    border: 1px solid #DEDCD2;
+    border-radius: 12px;
+    box-shadow: 0 10px 35px rgba(5, 18, 13, 0.18);
+    overflow: hidden;
+    z-index: 1003;
+    animation: dropdownFade 0.18s ease-out;
+}
+
+/* ==============================
+   DROPDOWN CUSTOMER HEADER
+============================== */
+
+.dropdown-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 16px;
+    background: #FCFAF6;
+}
+
+.dropdown-avatar {
+    width: 46px;
+    height: 46px;
+    min-width: 46px;
+    border-radius: 50%;
+    background: #E5E5D8;
+    color: #24362B;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.customer-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.customer-name {
+    color: #05120D;
+    font-size: 14px;
+    font-weight: 650;
+    overflow-wrap: anywhere;
+    line-height: 1.5;
+}
+
+.customer-role {
+    color: #626552;
+    font-size: 12px;
+    margin-top: 3px;
+}
+
+/* ==============================
+   DROPDOWN DIVIDER
+============================== */
+
+.dropdown-divider {
+    height: 1px;
+    background: #DEDCD2;
+    margin: 0;
+}
+
+/* ==============================
+   DROPDOWN MENU ITEMS
+============================== */
+
+.dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 14px 18px;
+    background: #FFFFFF;
+    border: none;
+    color: #24362B;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.dropdown-item lightning-icon {
+    --slds-c-icon-color-foreground-default: #626552;
+}
+
+.dropdown-item:hover {
+    background: #F5F2E9;
+    color: #995F02;
+}
+
+.dropdown-item:hover lightning-icon {
+    --slds-c-icon-color-foreground-default: #995F02;
+}
+
+/* ==============================
+   LOGOUT OPTION
+============================== */
+
+.logout-item {
+    color: #B91C1C;
+}
+
+.logout-item lightning-icon {
+    --slds-c-icon-color-foreground-default: #B91C1C;
+}
+
+.logout-item:hover {
+    background: #FEF2F2;
+    color: #991B1B;
+}
+
+.logout-item:hover lightning-icon {
+    --slds-c-icon-color-foreground-default: #991B1B;
+}
+
+/* ==============================
+   DROPDOWN ANIMATION
+============================== */
+
+@keyframes dropdownFade {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==============================
+   ACCESSIBILITY
+============================== */
+
+.profile-trigger:focus-visible,
+.dropdown-item:focus-visible {
+    outline: 2px solid #D9A54C;
+    outline-offset: -2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .profile-dropdown {
+        animation: none;
+    }
+
+    .profile-trigger,
+    .profile-arrow,
+    .dropdown-item {
+        transition: none;
+    }
+}
+
+/* ==============================
+   TABLET RESPONSIVENESS
+============================== */
+
+@media (max-width: 1024px) {
+
+    .profile-name {
+        max-width: 130px;
+        font-size: 13px;
+    }
+
+    .profile-trigger {
+        gap: 8px;
+        padding: 5px 8px;
+    }
+}
+
+/* ==============================
+   MOBILE RESPONSIVENESS
+============================== */
+
+@media (max-width: 768px) {
+
+    .profile-avatar {
+        width: 32px;
+        height: 32px;
+        min-width: 32px;
+        font-size: 12px;
+    }
+
+    .profile-name {
+        font-size: 12px;
+        max-width: 120px;
+    }
+
+    .profile-trigger {
+        gap: 7px;
+        padding: 5px 7px;
+    }
+
+    .profile-dropdown {
+        width: 250px;
+        max-width: calc(100vw - 24px);
+        right: auto;
+        left: 50%;
+        transform: translateX(-50%);
+        animation: none;
+    }
+
+    .dropdown-header {
+        padding: 14px;
+    }
+
+    .dropdown-item {
+        padding: 12px 16px;
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,152 @@
+{
+  "appPageId" : "5a6e06ee-b88b-4bfc-8bb0-6d78106585bd",
+  "componentName" : "siteforce:dynamicLayout",
+  "dataProviders" : [ ],
+  "id" : "501e957f-88c4-4783-916c-878eccce3161",
+  "label" : "Contact Support New",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0)",
+        "backgroundOverlay" : "rgba(0,0,0,0.5)",
+        "contentAreaWidth" : 90,
+        "sectionConfig" : {
+          "UUID" : "141f84a1-ecc1-46c9-92d2-194b1963c04a",
+          "columns" : [ {
+            "UUID" : "2999f99d-796b-4de4-aa4a-ef1ff69522f6",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "12",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 150
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "141f84a1-ecc1-46c9-92d2-194b1963c04a",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "richTextValue" : "<div style=\"font-family: 'Segoe UI', Arial, sans-serif;\n            padding: 24px 0 20px;\">\n\n    <div style=\"font-size: 13px;\n                color: #626552;\n                margin-bottom: 18px;\">\n\n        <a href=\"/ServiceHub/s/\"\n           style=\"color: #995F02;\n                  text-decoration: none;\n                  font-weight: 500;\">\n            Home\n        </a>\n\n        <span style=\"margin: 0 10px;\">/</span>\n\n        <span>Contact Support</span>\n\n    </div>\n\n    <h1 style=\"font-size: 34px;\n               font-weight: 700;\n               color: #05120D;\n               margin: 0 0 10px;\n               line-height: 1.3;\">\n\n        Contact Support\n\n    </h1>\n\n    <p style=\"font-size: 16px;\n              color: #626552;\n              line-height: 1.6;\n              margin: 0;\">\n\n        We're here to help. Tell us what you\n        need assistance with.\n\n    </p>\n\n    <div style=\"height: 1px;\n                background: #DEDCD2;\n                margin-top: 24px;\">\n    </div>\n\n</div>"
+          },
+          "componentName" : "forceCommunity:htmlBlock",
+          "id" : "2ef738d0-5eb8-4b60-88bc-abdb9505d1b5",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "2999f99d-796b-4de4-aa4a-ef1ff69522f6",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0)",
+        "backgroundOverlay" : "rgba(0,0,0,0.5)",
+        "contentAreaWidth" : 73,
+        "sectionConfig" : {
+          "UUID" : "395e4966-2477-41d7-b6cb-3ac799d59988",
+          "columns" : [ {
+            "UUID" : "101f262a-f72d-4e66-a9ba-59ecc06c3288",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "7",
+            "seedComponents" : [ ]
+          }, {
+            "UUID" : "3dfd29ee-0455-4dc1-b9e3-f8537b1b2943",
+            "columnKey" : "864aa",
+            "columnName" : "Column 2",
+            "columnWidth" : "5",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 300
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "395e4966-2477-41d7-b6cb-3ac799d59988",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "allowAttachments" : true,
+            "attachmentLabel" : "Upload File",
+            "buttonAlignment" : "center",
+            "buttonBgColor" : "",
+            "buttonBgHoverColor" : "",
+            "buttonBorderColor" : "",
+            "buttonMaxWidth" : "",
+            "buttonRadius" : 8,
+            "buttonTextColor" : "",
+            "buttonTextHoverColor" : "",
+            "callToAction" : false,
+            "callToActionButtonText" : "",
+            "callToActionText" : "",
+            "callToActionUrl" : "",
+            "confirmationSubtext" : "We’ll get back to you soon.",
+            "confirmationText" : "Your case was created.",
+            "guestQuickActionName" : "Select or configure a global action",
+            "headerSubtitle" : "Tell us how we can help.",
+            "headerTitle" : "Send us a message",
+            "isMicrobatch" : false,
+            "quickActionName" : "NewCommunityCase",
+            "requestSummaryText" : "Case summary"
+          },
+          "componentName" : "forceCommunity:contactSupportForm",
+          "id" : "b981988b-1d0f-4138-ba82-2033ed1ff14c",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "101f262a-f72d-4e66-a9ba-59ecc06c3288",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "richTextValue" : "<div style=\"font-family: 'Segoe UI', Arial, sans-serif;\">\n\n    <!-- QUICK ASSISTANCE HEADING -->\n\n    <h2 style=\"font-size: 20px;\n               font-weight: 700;\n               color: #05120D;\n               margin: 0 0 6px;\">\n\n        Quick Assistance\n\n    </h2>\n\n    <p style=\"font-size: 13px;\n              color: #626552;\n              margin: 0 0 16px;\">\n\n        Find the answers you need.\n\n    </p>\n\n\n    <!-- FAQ CARD -->\n\n    <a href=\"/ServiceHub/s/faq\"\n       style=\"display: block;\n              text-decoration: none;\n              background: #FFFFFF;\n              border: 1px solid #DEDCD2;\n              border-radius: 12px;\n              padding: 16px;\n              margin-bottom: 12px;\">\n\n        <div style=\"display: flex;\n                    align-items: center;\n                    gap: 14px;\">\n\n            <div style=\"width: 44px;\n                        height: 44px;\n                        background: #E5E5D8;\n                        border-radius: 10px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        flex-shrink: 0;\">\n\n                <span style=\"display: inline-block;\n                             width: 24px;\n                             height: 24px;\n                             border: 2px solid #995F02;\n                             border-radius: 50%;\n                             color: #995F02;\n                             font-size: 17px;\n                             font-weight: 600;\n                             text-align: center;\n                             line-height: 20px;\">\n                    ?\n                </span>\n\n            </div>\n\n            <div style=\"flex: 1;\">\n\n                <h3 style=\"font-size: 15px;\n                           font-weight: 700;\n                           color: #05120D;\n                           margin: 0 0 5px;\">\n\n                    Frequently Asked Questions\n\n                </h3>\n\n                <p style=\"font-size: 13px;\n                          color: #626552;\n                          line-height: 1.5;\n                          margin: 0;\">\n\n                    Find instant answers.\n\n                </p>\n\n            </div>\n\n            <span style=\"font-size: 24px;\n                         color: #995F02;\">\n                &#8250;\n            </span>\n\n        </div>\n\n    </a>\n\n\n    <!-- TRACK COMPLAINT CARD -->\n\n    <a href=\"/ServiceHub/s/track-complaint\"\n       style=\"display: block;\n              text-decoration: none;\n              background: #FFFFFF;\n              border: 1px solid #DEDCD2;\n              border-radius: 12px;\n              padding: 16px;\n              margin-bottom: 12px;\">\n\n        <div style=\"display: flex;\n                    align-items: center;\n                    gap: 14px;\">\n\n            <div style=\"width: 44px;\n                        height: 44px;\n                        background: #E5E5D8;\n                        border-radius: 10px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        flex-shrink: 0;\">\n\n                <div style=\"position: relative;\n                            width: 25px;\n                            height: 25px;\">\n\n                    <div style=\"width: 18px;\n                                height: 18px;\n                                border: 2px solid #995F02;\n                                border-radius: 50%;\">\n                    </div>\n\n                    <div style=\"position: absolute;\n                                width: 11px;\n                                height: 2px;\n                                background: #995F02;\n                                transform: rotate(45deg);\n                                top: 20px;\n                                left: 15px;\">\n                    </div>\n\n                </div>\n\n            </div>\n\n            <div style=\"flex: 1;\">\n\n                <h3 style=\"font-size: 15px;\n                           font-weight: 700;\n                           color: #05120D;\n                           margin: 0 0 5px;\">\n\n                    Track Your Complaint\n\n                </h3>\n\n                <p style=\"font-size: 13px;\n                          color: #626552;\n                          line-height: 1.5;\n                          margin: 0;\">\n\n                    Check your complaint status.\n\n                </p>\n\n            </div>\n\n            <span style=\"font-size: 24px;\n                         color: #995F02;\">\n                &#8250;\n            </span>\n\n        </div>\n\n    </a>\n\n\n    <!-- MY COMPLAINTS CARD -->\n\n    <a href=\"/ServiceHub/s/my-complaints\"\n       style=\"display: block;\n              text-decoration: none;\n              background: #FFFFFF;\n              border: 1px solid #DEDCD2;\n              border-radius: 12px;\n              padding: 16px;\">\n\n        <div style=\"display: flex;\n                    align-items: center;\n                    gap: 14px;\">\n\n            <div style=\"width: 44px;\n                        height: 44px;\n                        background: #E5E5D8;\n                        border-radius: 10px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        flex-shrink: 0;\">\n\n                <div style=\"width: 21px;\n                            height: 26px;\n                            border: 2px solid #995F02;\n                            border-radius: 3px;\n                            padding: 5px 3px;\">\n\n                    <div style=\"height: 2px;\n                                background: #995F02;\n                                margin-bottom: 4px;\">\n                    </div>\n\n                    <div style=\"height: 2px;\n                                background: #995F02;\n                                margin-bottom: 4px;\">\n                    </div>\n\n                    <div style=\"height: 2px;\n                                background: #995F02;\">\n                    </div>\n\n                </div>\n\n            </div>\n\n            <div style=\"flex: 1;\">\n\n                <h3 style=\"font-size: 15px;\n                           font-weight: 700;\n                           color: #05120D;\n                           margin: 0 0 5px;\">\n\n                    My Complaints\n\n                </h3>\n\n                <p style=\"font-size: 13px;\n                          color: #626552;\n                          line-height: 1.5;\n                          margin: 0;\">\n\n                    View your submitted complaints.\n\n                </p>\n\n            </div>\n\n            <span style=\"font-size: 24px;\n                         color: #995F02;\">\n                &#8250;\n            </span>\n\n        </div>\n\n    </a>\n\n\n    <!-- SUPPORT BANNER -->\n\n    <div style=\"background: linear-gradient(135deg, #05120D, #24362B);\n                border-radius: 12px;\n                padding: 24px;\n                margin-top: 24px;\">\n\n        <div style=\"width: 44px;\n                    height: 44px;\n                    background: #304238;\n                    border-radius: 10px;\n                    color: #D9A54C;\n                    font-size: 26px;\n                    text-align: center;\n                    line-height: 44px;\n                    margin-bottom: 16px;\">\n\n            &#9825;\n\n        </div>\n\n        <h2 style=\"font-size: 22px;\n                   font-weight: 700;\n                   color: #FFFFFF;\n                   margin: 0 0 12px;\">\n\n            We're here for you.\n\n        </h2>\n\n        <p style=\"font-size: 14px;\n                  color: #C5C9BE;\n                  line-height: 1.7;\n                  margin: 0 0 18px;\">\n\n            Our support team is committed to helping\n            you resolve your concerns and making your\n            experience better.\n\n        </p>\n\n        <div style=\"height: 1px;\n                    background: #3D4B40;\n                    margin-bottom: 16px;\">\n        </div>\n\n        <p style=\"font-size: 11px;\n                  font-weight: 600;\n                  letter-spacing: 1.5px;\n                  color: #D9A54C;\n                  margin: 0;\">\n\n            CONNECT. RESOLVE. DELIVER.\n\n        </p>\n\n    </div>\n\n</div>"
+          },
+          "componentName" : "forceCommunity:htmlBlock",
+          "id" : "5fe3e065-92a1-4536-ac12-a231667b2a8d",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "3dfd29ee-0455-4dc1-b9e3-f8537b1b2943",
+        "regionLabel" : "Column 2",
+        "regionName" : "864aa",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "855b1052-65c5-436d-90bd-88b921245ed3",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Contact Support New"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "e69230ad-1cbe-4566-ad3f-398c3024e346",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "3dea3741-22b2-4cd9-861b-248f02375a00",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "XE1i3BI7cR1wtDVBNRsv74gGbqwxGy",
+  "type" : "view",
+  "viewType" : "custom-contact-support-new"
+}

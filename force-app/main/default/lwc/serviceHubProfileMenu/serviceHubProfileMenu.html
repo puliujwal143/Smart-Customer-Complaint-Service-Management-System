@@ -1,0 +1,122 @@
+<template>
+
+    <div class="profile-wrapper">
+
+        <!-- PROFILE BUTTON -->
+
+        <button
+            class="profile-trigger"
+            onclick={toggleMenu}
+            aria-expanded={isMenuOpen}
+            aria-label="Toggle profile menu">
+
+            <!-- Avatar Circle -->
+
+            <span class="profile-avatar">
+                {initials}
+            </span>
+
+            <!-- Dynamic Customer Name -->
+
+            <span class="profile-name">
+                {userName}
+            </span>
+
+            <!-- Dropdown Arrow -->
+
+            <lightning-icon
+                icon-name="utility:chevrondown"
+                size="xx-small"
+                class={arrowClass}>
+            </lightning-icon>
+
+        </button>
+
+        <!-- PROFILE DROPDOWN -->
+
+        <template if:true={isMenuOpen}>
+
+            <div class="dropdown-backdrop"
+                 onclick={closeMenu}>
+            </div>
+
+            <div class="profile-dropdown">
+
+                <!-- Customer Information -->
+
+                <div class="dropdown-header">
+
+                    <div class="dropdown-avatar">
+                        {initials}
+                    </div>
+
+                    <div class="customer-info">
+
+                        <div class="customer-name">
+                            {userName}
+                        </div>
+
+                        <div class="customer-role">
+                            Customer Account
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="dropdown-divider"></div>
+
+                <!-- Home -->
+
+                <button
+                    class="dropdown-item"
+                    onclick={navigateHome}>
+
+                    <lightning-icon
+                        icon-name="utility:home"
+                        size="x-small">
+                    </lightning-icon>
+
+                    <span>Home</span>
+
+                </button>
+
+                <!-- My Profile -->
+
+                <button
+                    class="dropdown-item"
+                    onclick={navigateProfile}>
+
+                    <lightning-icon
+                        icon-name="utility:user"
+                        size="x-small">
+                    </lightning-icon>
+
+                    <span>My Profile</span>
+
+                </button>
+
+                <div class="dropdown-divider"></div>
+
+                <!-- Logout -->
+
+                <button
+                    class="dropdown-item logout-item"
+                    onclick={handleLogout}>
+
+                    <lightning-icon
+                        icon-name="utility:logout"
+                        size="x-small">
+                    </lightning-icon>
+
+                    <span>Logout</span>
+
+                </button>
+
+            </div>
+
+        </template>
+
+    </div>
+
+</template>

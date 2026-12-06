@@ -1,0 +1,132 @@
+{
+  "appPageId" : "5a6e06ee-b88b-4bfc-8bb0-6d78106585bd",
+  "componentName" : "siteforce:dynamicLayout",
+  "dataProviders" : [ ],
+  "id" : "8941b1d6-738b-46b3-b57d-b19d0010006e",
+  "label" : "Submit Complaint",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0)",
+        "backgroundOverlay" : "rgba(0,0,0,0.5)",
+        "contentAreaWidth" : 90,
+        "sectionConfig" : {
+          "UUID" : "970c11e8-ea96-4688-ab61-353699b840b2",
+          "columns" : [ {
+            "UUID" : "56ff3748-b5d0-46d1-ab31-2285d8fea936",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "12",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 153
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "970c11e8-ea96-4688-ab61-353699b840b2",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "richTextValue" : "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; padding: 16px 0 10px;\">\n\n    <!-- Breadcrumb -->\n\n    <div style=\"font-size: 13px; color: #626552; margin-bottom: 14px;\">\n\n        <a href=\"/ServiceHub/s/\"\n           style=\"color: #995F02; text-decoration: none; font-weight: 500;\">\n            Home\n        </a>\n\n        <span style=\"margin: 0 8px; color: #8E907B;\">/</span>\n\n        <span>Submit Complaint</span>\n\n    </div>\n\n    <!-- Page Heading -->\n\n    <h1 style=\"font-size: 34px; font-weight: 700; color: #05120D; margin: 0 0 8px;\">\n        Submit a Complaint\n    </h1>\n\n    <p style=\"font-size: 16px; color: #626552; line-height: 1.6; margin: 0;\">\n        Tell us what went wrong. We're here to help you resolve it.\n    </p>\n\n    <!-- Divider -->\n\n    <div style=\"height: 1px; background: #DEDCD2; margin-top: 20px;\"></div>\n\n</div>"
+          },
+          "componentName" : "forceCommunity:htmlBlock",
+          "id" : "04629e43-7bf2-4c27-ac4c-1062e27bd8e2",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "56ff3748-b5d0-46d1-ab31-2285d8fea936",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0)",
+        "backgroundOverlay" : "rgba(0,0,0,0.5)",
+        "contentAreaWidth" : 90,
+        "sectionConfig" : {
+          "UUID" : "8fa67cd2-1b0d-4ad3-9ca8-b58b5a6158af",
+          "columns" : [ {
+            "UUID" : "4d095ab3-d07c-4a06-9cfb-d67ecdad198c",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "8",
+            "seedComponents" : [ ]
+          }, {
+            "UUID" : "3c619a2f-9166-43be-83cb-7dd004c1116d",
+            "columnKey" : "3889d",
+            "columnName" : "Column 2",
+            "columnWidth" : "4",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 300
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "8fa67cd2-1b0d-4ad3-9ca8-b58b5a6158af",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "flowArguments" : "",
+            "flowName" : "ServiceHub_Complaint_Submission"
+          },
+          "componentName" : "forceCommunity:flowCommunity",
+          "id" : "1c512917-4c76-4d6e-bfa2-ff9be5f6db8b",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "4d095ab3-d07c-4a06-9cfb-d67ecdad198c",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "richTextValue" : "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; width: 100%; box-sizing: border-box;\">\n\n    <!-- SUPPORT INFORMATION CARD -->\n\n    <div style=\"background: #05120D; border-radius: 16px; padding: 26px; margin-bottom: 16px; color: #FFFFFF;\">\n\n        <div style=\"font-size: 32px; color: #D9A54C; margin-bottom: 16px;\">\n            &#127911;\n        </div>\n\n        <h2 style=\"font-size: 23px; font-weight: 700; color: #FFFFFF; margin: 0 0 14px;\">\n            We're here to help.\n        </h2>\n\n        <p style=\"font-size: 14px; line-height: 1.7; color: #E5E5D8; margin: 0;\">\n            Our support team will review your complaint and work towards a resolution.\n        </p>\n\n        <div style=\"height: 1px; background: #465047; margin: 24px 0;\"></div>\n\n        <h3 style=\"font-size: 17px; font-weight: 600; color: #D9A54C; margin: 0 0 22px;\">\n            What happens next?\n        </h3>\n\n        <div style=\"display: flex; align-items: center; gap: 12px; margin-bottom: 22px;\">\n            <span style=\"color: #D9A54C; font-size: 18px;\">&#10003;</span>\n            <span style=\"font-size: 14px; color: #FFFFFF;\">\n                Complaint registered\n            </span>\n        </div>\n\n        <div style=\"display: flex; align-items: center; gap: 12px; margin-bottom: 22px;\">\n            <span style=\"color: #D9A54C; font-size: 18px;\">&#10003;</span>\n            <span style=\"font-size: 14px; color: #FFFFFF;\">\n                Assigned to support team\n            </span>\n        </div>\n\n        <div style=\"display: flex; align-items: center; gap: 12px; margin-bottom: 22px;\">\n            <span style=\"color: #D9A54C; font-size: 18px;\">&#9993;</span>\n            <span style=\"font-size: 14px; color: #FFFFFF;\">\n                Email confirmation\n            </span>\n        </div>\n\n        <div style=\"display: flex; align-items: center; gap: 12px;\">\n            <span style=\"color: #D9A54C; font-size: 18px;\">&#10003;</span>\n            <span style=\"font-size: 14px; color: #FFFFFF;\">\n                Resolution updates\n            </span>\n        </div>\n\n    </div>\n\n\n    <!-- HELPFUL TIPS CARD -->\n\n    <div style=\"background: #E5E5D8; border-radius: 16px; padding: 22px; margin-bottom: 16px;\">\n\n        <h3 style=\"font-size: 18px; font-weight: 600; color: #05120D; margin: 0 0 14px;\">\n            <span style=\"color: #995F02; margin-right: 8px;\">&#9734;</span>\n            Helpful Tips\n        </h3>\n\n        <p style=\"font-size: 14px; color: #626552; margin: 0 0 10px;\">\n            &#8226; Use a clear subject.\n        </p>\n\n        <p style=\"font-size: 14px; color: #626552; margin: 0 0 10px;\">\n            &#8226; Provide relevant details.\n        </p>\n\n        <p style=\"font-size: 14px; color: #626552; margin: 0;\">\n            &#8226; Select an appropriate priority.\n        </p>\n\n    </div>\n\n\n    <!-- HELP CENTER CARD -->\n\n    <div style=\"background: #FFFFFF; border: 1px solid #DEDCD2; border-radius: 16px; padding: 22px;\">\n\n        <h3 style=\"font-size: 18px; font-weight: 600; color: #05120D; margin: 0 0 10px;\">\n            Need assistance?\n        </h3>\n\n        <p style=\"font-size: 14px; color: #626552; line-height: 1.6; margin: 0 0 14px;\">\n            Find answers to common questions in our Help Center.\n        </p>\n\n        <a href=\"/ServiceHub/s/faq\"\n           style=\"color: #995F02; font-size: 14px; font-weight: 600; text-decoration: none;\">\n            Visit Help Center &#8594;\n        </a>\n\n    </div>\n\n</div>"
+          },
+          "componentName" : "forceCommunity:htmlBlock",
+          "id" : "f15fcad4-2219-479b-acbf-1830bae2c651",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "3c619a2f-9166-43be-83cb-7dd004c1116d",
+        "regionLabel" : "Column 2",
+        "regionName" : "3889d",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "c7ce68a0-5fdb-462e-91d9-394fa39504c7",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Submit Complaint"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "5807b2a3-5072-451a-a476-7f307df5e500",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "d7ead68d-6ab3-44cd-889d-bd8f7e400378",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "XE1i3BI7cR1wtDVBNRsv74gGbqwxGy",
+  "type" : "view",
+  "viewType" : "custom-submit-complaint"
+}

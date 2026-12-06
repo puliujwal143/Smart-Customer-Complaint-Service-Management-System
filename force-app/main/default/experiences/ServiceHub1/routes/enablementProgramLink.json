@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "bdd0b2c0-ef16-4a4a-9c4c-8ec3ab0fadad",
+  "appPageId" : "5a6e06ee-b88b-4bfc-8bb0-6d78106585bd",
+  "configurationTags" : [ ],
+  "devName" : "Enablement_Program_Link",
+  "id" : "f91adf03-3a46-48e3-b352-2717ac0db270",
+  "label" : "Enablement Program Link",
+  "routeType" : "enablement-program-link",
+  "type" : "route",
+  "urlPrefix" : "enablement-program-link"
+}

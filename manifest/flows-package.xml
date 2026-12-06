@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+
+    <!-- ServiceHub Flows -->
+    <types>
+        <members>ServiceHub_Automatic_Case_Assignment</members>
+        <members>ServiceHub_Track_Complaint</members>
+        <members>ServiceHub_Complaint_Acknowledgement_Notification</members>
+        <members>ServiceHub_Customer_Nickname_Automation</members>
+        <members>ServiceHub_Complaint_Status_Update_Notification</members>
+        <members>ServiceHub_Complaint_Submission</members>
+        <name>Flow</name>
+    </types>
+
+    <version>65.0</version>
+
+</Package>

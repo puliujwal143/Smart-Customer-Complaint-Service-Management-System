@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "bc5007f6-bda3-4e82-a387-2a3bfd79af15",
+  "appPageId" : "5a6e06ee-b88b-4bfc-8bb0-6d78106585bd",
+  "configurationTags" : [ ],
+  "devName" : "My_Complaints__c",
+  "id" : "101c0271-1f92-4075-ac95-6b31447610e3",
+  "label" : "My Complaints",
+  "pageAccess" : "RequiresLogin",
+  "routeType" : "custom-my-complaints",
+  "type" : "route",
+  "urlPrefix" : "my-complaints"
+}

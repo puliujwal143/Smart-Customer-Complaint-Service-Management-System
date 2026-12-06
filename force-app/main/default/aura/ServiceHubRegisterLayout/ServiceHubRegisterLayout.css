@@ -1,0 +1,486 @@
+.THIS {
+    width: 100%;
+    min-height: 100vh;
+    background: #F5F2E9;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+/* Main Page */
+
+.THIS .register-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Main Container */
+
+.THIS .register-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    max-width: 1000px;
+    min-height: 540px;
+    background: #FFFFFF;
+    border: 1px solid #DEDCD2;
+    border-radius: 20px;
+    padding: 12px;
+    box-shadow: 0 12px 40px rgba(5, 18, 13, 0.10);
+    box-sizing: border-box;
+}
+
+/* Left Branding Panel */
+
+.THIS .branding-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(145deg, #05120D, #24362B);
+    color: #FFFFFF;
+    padding: 35px;
+    border-radius: 15px;
+    box-sizing: border-box;
+}
+
+.THIS .brand-name {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 30px;
+    color: #FFFFFF;
+}
+
+.THIS .brand-name span {
+    color: #D9A54C;
+}
+
+.THIS .brand-heading {
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: #FFFFFF;
+    margin-bottom: 18px;
+}
+
+.THIS .brand-description {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #C5C9BE;
+    margin-bottom: 28px;
+}
+
+/* Features */
+
+.THIS .features {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.THIS .feature-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    font-size: 14px;
+    color: #FFFFFF;
+}
+
+.THIS .feature-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+    background: rgba(217, 165, 76, 0.15);
+    color: #D9A54C;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.THIS .brand-tagline {
+    margin-top: 32px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    color: #D9A54C;
+}
+
+/* Right Registration Panel */
+
+.THIS .form-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    padding: 30px 35px;
+    background: #FFFFFF;
+    box-sizing: border-box;
+}
+
+.THIS .welcome-heading {
+    font-size: 30px;
+    font-weight: 700;
+    color: #05120D;
+    line-height: 1.3;
+    margin-bottom: 8px;
+}
+
+.THIS .welcome-description {
+    font-size: 14px;
+    color: #626552;
+    margin-bottom: 24px;
+}
+
+/* Native Salesforce Registration Form */
+
+.THIS .registration-content {
+    width: 100%;
+    min-width: 0;
+    color: #05120D;
+}
+
+.THIS .registration-content input {
+    width: 100%;
+    min-height: 46px;
+    font-size: 14px;
+    color: #05120D;
+    background-color: #FFFFFF;
+    box-sizing: border-box;
+}
+
+.THIS .registration-content input::placeholder {
+    color: #767866;
+}
+
+.THIS .registration-content input:focus {
+    outline: none;
+}
+
+.THIS .registration-content button,
+.THIS .registration-content input[type="submit"] {
+    width: 100%;
+    min-height: 48px;
+    background: #995F02 !important;
+    border: 1px solid #995F02 !important;
+    border-radius: 8px !important;
+    color: #FFFFFF !important;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.THIS .registration-content button:hover,
+.THIS .registration-content input[type="submit"]:hover {
+    background: #7D4D02 !important;
+    border-color: #7D4D02 !important;
+}
+
+.THIS .registration-content a {
+    color: #995F02 !important;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.THIS .registration-content a:hover {
+    text-decoration: underline;
+}
+
+.THIS .registration-content p {
+    color: #626552;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* Keyboard Accessibility */
+
+.THIS .registration-content input:focus-visible,
+.THIS .registration-content button:focus-visible,
+.THIS .registration-content a:focus-visible {
+    outline: 2px solid #995F02;
+    outline-offset: 3px;
+}
+
+/* Security Message */
+
+.THIS .security-message {
+    text-align: center;
+    color: #626552;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+/* Footer */
+
+.THIS .register-footer {
+    text-align: center;
+    color: #626552;
+    font-size: 12px;
+    padding-top: 16px;
+}
+
+/* Tablet and Mobile Responsive Layout */
+
+@media screen and (max-width: 768px) {
+
+    .THIS .register-page {
+        padding: 15px;
+        justify-content: flex-start;
+    }
+
+    .THIS .register-container {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        padding: 10px;
+        border-radius: 15px;
+    }
+
+    .THIS .branding-panel {
+        padding: 25px;
+    }
+
+    .THIS .brand-name {
+        font-size: 27px;
+        margin-bottom: 18px;
+    }
+
+    .THIS .brand-heading {
+        font-size: 26px;
+    }
+
+    .THIS .brand-description {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    .THIS .features {
+        gap: 12px;
+    }
+
+    .THIS .brand-tagline {
+        margin-top: 22px;
+    }
+
+    .THIS .form-panel {
+        padding: 28px 20px;
+    }
+
+    .THIS .welcome-heading {
+        font-size: 26px;
+    }
+
+    .THIS .register-footer {
+        font-size: 11px;
+    }
+}
+
+/* =========================================
+   FINAL REGISTRATION DESIGN CORRECTIONS
+   ========================================= */
+
+/* Center the entire page */
+
+.THIS {
+    width: 100% !important;
+    min-height: 100vh;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 16px 20px !important;
+    box-sizing: border-box !important;
+}
+
+/* Center the main card */
+
+.THIS .register-container {
+    width: 100% !important;
+    max-width: 1000px !important;
+    min-height: 520px !important;
+    margin: 0 auto !important;
+    align-self: center !important;
+}
+
+/* Reduce unnecessary spacing */
+
+.THIS .form-panel {
+    padding: 24px 30px !important;
+}
+
+.THIS .welcome-description {
+    margin-bottom: 20px !important;
+}
+
+/* Remove empty content header spacing */
+
+.THIS .registration-content .comm-content-header:empty {
+    display: none !important;
+}
+
+/* Remove extra Salesforce content padding */
+
+.THIS .registration-content .contentRegion {
+    padding: 0 !important;
+}
+
+/* Native Salesforce registration component */
+
+.THIS .salesforceIdentitySelfRegister2 {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Modern input field container */
+
+.THIS .salesforceIdentitySelfRegister2 .inputContainer {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 12px !important;
+
+    width: 100% !important;
+    height: auto !important;
+    min-height: 48px !important;
+
+    padding: 0 14px !important;
+    margin: 0 0 14px !important;
+
+    background: #FFFFFF !important;
+    border: 1px solid #DEDCD2 !important;
+    border-radius: 8px !important;
+
+    box-sizing: border-box !important;
+    box-shadow: none !important;
+}
+
+/* Input container focus effect */
+
+.THIS .salesforceIdentitySelfRegister2 .inputContainer:focus-within {
+    border-color: #995F02 !important;
+    box-shadow: 0 0 0 3px rgba(153, 95, 2, 0.10) !important;
+}
+
+/* Input icons */
+
+.THIS .salesforceIdentitySelfRegister2 .inputIcon {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    position: static !important;
+    flex-shrink: 0 !important;
+
+    width: 18px !important;
+    height: 18px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    --slds-c-icon-color-foreground-default: #626552;
+}
+
+/* Salesforce input wrapper */
+
+.THIS .salesforceIdentitySelfRegister2 .inputContainer .uiInput {
+    flex: 1 !important;
+    width: auto !important;
+    min-width: 0 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Actual text input */
+
+.THIS .salesforceIdentitySelfRegister2 .inputContainer .inputBox {
+    display: block !important;
+    width: 100% !important;
+
+    height: 46px !important;
+    min-height: 46px !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+
+    background: transparent !important;
+    color: #05120D !important;
+
+    font-size: 14px !important;
+    box-sizing: border-box !important;
+}
+
+/* Placeholder text */
+
+.THIS .salesforceIdentitySelfRegister2 .inputBox::placeholder {
+    color: #626552 !important;
+    opacity: 1 !important;
+}
+
+/* Sign Up button */
+
+.THIS .salesforceIdentitySelfRegister2 button {
+    width: 100% !important;
+    min-height: 48px !important;
+
+    margin-top: 4px !important;
+
+    background: #995F02 !important;
+    color: #FFFFFF !important;
+
+    border: 1px solid #995F02 !important;
+    border-radius: 8px !important;
+
+    font-size: 15px !important;
+    font-weight: 600 !important;
+}
+
+/* Security message */
+
+.THIS .security-message {
+    margin-top: 16px !important;
+}
+
+/* Footer */
+
+.THIS .register-footer {
+    width: 100% !important;
+    text-align: center !important;
+    padding-top: 12px !important;
+}
+
+/* Responsive mobile layout */
+
+@media screen and (max-width: 768px) {
+
+    .THIS {
+        padding: 12px !important;
+        justify-content: flex-start !important;
+    }
+
+    .THIS .register-container {
+        grid-template-columns: 1fr !important;
+        max-width: 500px !important;
+    }
+
+    .THIS .form-panel {
+        padding: 24px 20px !important;
+    }
+}
+
+/* Native Sign Up hover override */
+.THIS .salesforceIdentitySelfRegister2 button:hover:not(:disabled) {
+    background: #7D4D02 !important;
+    border-color: #7D4D02 !important;
+}

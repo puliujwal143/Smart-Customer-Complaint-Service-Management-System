@@ -1,0 +1,68 @@
+{
+  "appPageId" : "5a6e06ee-b88b-4bfc-8bb0-6d78106585bd",
+  "componentName" : "siteforce:dynamicLayout",
+  "dataProviders" : [ ],
+  "id" : "a90d5074-6d78-4174-8ba7-b14dcc8f1130",
+  "label" : "FAQ",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0)",
+        "backgroundOverlay" : "rgba(0,0,0,0.5)",
+        "contentAreaWidth" : 100,
+        "sectionConfig" : {
+          "UUID" : "a1036235-d923-496d-b557-d00caf7a510e",
+          "columns" : [ {
+            "UUID" : "eca4a628-749d-49d8-92fd-5e78de88db76",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "12",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 300
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "a1036235-d923-496d-b557-d00caf7a510e",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : { },
+          "componentName" : "c:serviceHubFAQ",
+          "id" : "6bad2e09-ecbe-4f4f-a894-36d178080f8e",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "eca4a628-749d-49d8-92fd-5e78de88db76",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "a1860113-f44b-4c4f-8d89-61517ce2ebed",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "FAQ"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "2b1ddf0e-eb87-4a40-972d-3783578553d9",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "f035a989-2012-4fab-8664-dfe3515dbe53",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "XE1i3BI7cR1wtDVBNRsv74gGbqwxGy",
+  "type" : "view",
+  "viewType" : "custom-faq"
+}

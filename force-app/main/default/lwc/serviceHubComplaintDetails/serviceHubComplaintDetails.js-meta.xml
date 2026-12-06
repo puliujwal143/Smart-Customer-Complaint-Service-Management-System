@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+
+    <apiVersion>65.0</apiVersion>
+    <isExposed>true</isExposed>
+
+    <masterLabel>ServiceHub Complaint Details</masterLabel>
+
+    <description>
+        Displays complaint information in the ServiceHub Track Complaint Flow.
+    </description>
+
+    <targets>
+        <target>lightning__FlowScreen</target>
+    </targets>
+
+    <targetConfigs>
+        <targetConfig targets="lightning__FlowScreen">
+
+            <property
+                name="complaintNumber"
+                type="String"
+                label="Complaint Number"
+                role="inputOnly"/>
+
+            <property
+                name="subject"
+                type="String"
+                label="Subject"
+                role="inputOnly"/>
+
+            <property
+                name="description"
+                type="String"
+                label="Description"
+                role="inputOnly"/>
+
+            <property
+                name="status"
+                type="String"
+                label="Current Status"
+                role="inputOnly"/>
+
+            <property
+                name="priority"
+                type="String"
+                label="Priority"
+                role="inputOnly"/>
+
+            <property
+                name="dateSubmitted"
+                type="DateTime"
+                label="Date Submitted"
+                role="inputOnly"/>
+
+        </targetConfig>
+    </targetConfigs>
+
+</LightningComponentBundle>

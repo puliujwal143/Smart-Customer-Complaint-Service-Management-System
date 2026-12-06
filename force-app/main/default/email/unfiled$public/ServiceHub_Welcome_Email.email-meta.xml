@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>Branded welcome email for newly registered ServiceHub customers.</description>
+    <encodingKey>UTF-8</encodingKey>
+    <name>ServiceHub - Welcome Email</name>
+    <style>none</style>
+    <subject>Welcome to ServiceHub – Your Account Is Ready!</subject>
+    <textOnly>Hi {!Receiving_User.FirstName},
+
+Welcome to {!Community_Name}!
+
+We are delighted to have you as part of our customer community.
+
+Your Account Details
+Username: {!Receiving_User.Username}
+
+Get started by visiting:
+{!Community_Url}
+
+With ServiceHub, you can:
+- Submit new complaints
+- Track complaint status
+- View your complaint history
+- Contact our support team
+- Access frequently asked questions
+
+We look forward to supporting you.
+
+Warm regards,
+ServiceHub Support Team
+{!Organization.Name}
+
+Simplifying Support. Delivering Solutions.</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

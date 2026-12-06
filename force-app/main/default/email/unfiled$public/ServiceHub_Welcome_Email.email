@@ -1,0 +1,164 @@
+<html>
+<body style="margin:0; padding:0; background-color:#F5F2E9; font-family:Arial,sans-serif;">
+
+<table width="100%" cellpadding="0" cellspacing="0"
+       style="background-color:#F5F2E9;">
+    <tr>
+        <td align="center" style="padding:30px 15px;">
+
+            <table width="100%" cellpadding="0" cellspacing="0"
+                   style="max-width:600px; background-color:#FCFAF6; border:1px solid #DEDCD2; border-radius:12px; overflow:hidden;">
+
+                <!-- HEADER -->
+
+                <tr>
+                    <td align="center"
+                        style="background-color:#05120D; padding:28px;">
+
+                        <div style="font-size:30px; font-weight:bold; color:#FFFFFF;">
+                            Service<span style="color:#D9A54C;">Hub</span>
+                        </div>
+
+                        <p style="color:#C5C9BE; font-size:13px; margin:8px 0 0;">
+                            Customer Support &amp; Complaint Management
+                        </p>
+
+                    </td>
+                </tr>
+
+                <!-- MAIN CONTENT -->
+
+                <tr>
+                    <td style="padding:32px;">
+
+                        <h2 style="color:#05120D; font-size:25px; margin:0 0 22px;">
+                            Welcome to {!Community_Name}!
+                        </h2>
+
+                        <p style="font-size:15px; color:#24362B;">
+                            Hi {!Receiving_User.FirstName},
+                        </p>
+
+                        <p style="font-size:15px; line-height:1.7; color:#24362B;">
+                            Welcome to ServiceHub! We are delighted to have
+                            you as part of our customer community.
+                        </p>
+
+                        <p style="font-size:15px; line-height:1.7; color:#24362B;">
+                            You can now submit complaints, track their
+                            progress and connect with our support team
+                            through a single platform.
+                        </p>
+
+                        <!-- ACCOUNT DETAILS -->
+
+                        <table width="100%" cellpadding="0" cellspacing="0"
+                               style="background-color:#E5E5D8; border:1px solid #C5C9BE; border-radius:8px; margin:24px 0;">
+
+                            <tr>
+                                <td style="padding:20px;">
+
+                                    <h3 style="color:#05120D; font-size:17px; margin:0 0 15px;">
+                                        Your Account Details
+                                    </h3>
+
+                                    <p style="font-size:14px; color:#24362B; margin:0 0 8px;">
+                                        Username
+                                    </p>
+
+                                    <p style="font-size:15px; font-weight:bold; color:#05120D; margin:0; word-break:break-word;">
+                                        {!Receiving_User.Username}
+                                    </p>
+
+                                </td>
+                            </tr>
+
+                        </table>
+
+                        <!-- CALL TO ACTION -->
+
+                        <table width="100%" cellpadding="0" cellspacing="0">
+                            <tr>
+                                <td align="center" style="padding:10px 0 25px;">
+
+                                    <a href="{!Community_Url}"
+                                       style="display:inline-block; background-color:#995F02; color:#FFFFFF; text-decoration:none; font-size:15px; font-weight:bold; padding:14px 30px; border-radius:8px;">
+                                        Get Started
+                                    </a>
+
+                                </td>
+                            </tr>
+                        </table>
+
+                        <p style="font-size:13px; line-height:1.6; color:#626552;">
+                            If the button above does not work, use the
+                            following link:
+                        </p>
+
+                        <p style="font-size:13px; word-break:break-all;">
+                            <a href="{!Community_Url}"
+                               style="color:#995F02;">
+                                {!Community_Url}
+                            </a>
+                        </p>
+
+                        <!-- FEATURES -->
+
+                        <div style="background-color:#F5F2E9; border-left:4px solid #D9A54C; padding:18px; margin:25px 0;">
+
+                            <h3 style="font-size:16px; color:#05120D; margin:0 0 12px;">
+                                What You Can Do with ServiceHub
+                            </h3>
+
+                            <ul style="font-size:14px; line-height:1.9; color:#24362B; padding-left:20px; margin:0;">
+                                <li>Submit new complaints</li>
+                                <li>Track complaint status</li>
+                                <li>View your complaint history</li>
+                                <li>Contact our support team</li>
+                                <li>Access frequently asked questions</li>
+                            </ul>
+
+                        </div>
+
+                        <p style="font-size:14px; line-height:1.7; color:#24362B;">
+                            We look forward to supporting you.
+                        </p>
+
+                        <p style="font-size:14px; color:#24362B;">
+                            Warm regards,<br>
+                            <strong>ServiceHub Support Team</strong><br>
+                            {!Organization.Name}
+                        </p>
+
+                    </td>
+                </tr>
+
+                <!-- FOOTER -->
+
+                <tr>
+                    <td align="center"
+                        style="background-color:#05120D; padding:24px;">
+
+                        <p style="color:#D9A54C; font-size:15px; font-weight:bold; margin:0 0 10px;">
+                            ServiceHub
+                        </p>
+
+                        <p style="color:#C5C9BE; font-size:12px; line-height:1.6; margin:0;">
+                            Simplifying Support. Delivering Solutions.
+                        </p>
+
+                        <p style="color:#C5C9BE; font-size:11px; margin:12px 0 0;">
+                            &copy; 2026 ServiceHub. All rights reserved.
+                        </p>
+
+                    </td>
+                </tr>
+
+            </table>
+
+        </td>
+    </tr>
+</table>
+
+</body>
+</html>

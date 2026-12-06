@@ -1,0 +1,674 @@
+<template>
+
+    <div class="profile-page">
+
+        <!-- PAGE HEADER -->
+
+        <div class="page-header">
+
+            <div class="breadcrumb">
+                <a href="/ServiceHub/s/">Home</a>
+                <span>/</span>
+                <span>My Profile</span>
+            </div>
+
+            <h1>My Profile</h1>
+
+            <p>
+                Manage your personal information and stay
+                updated on your support activity.
+            </p>
+
+        </div>
+
+        <!-- LOADING STATE -->
+
+        <template lwc:if={isLoading}>
+            <div class="loading-container">
+                <lightning-spinner
+                    alternative-text="Loading profile"
+                    size="medium">
+                </lightning-spinner>
+            </div>
+        </template>
+
+        <!-- ERROR STATE -->
+
+        <template lwc:elseif={hasError}>
+            <div class="error-container">
+
+                <lightning-icon
+                    icon-name="utility:error"
+                    size="medium">
+                </lightning-icon>
+
+                <h2>Unable to load your profile</h2>
+
+                <p>{errorMessage}</p>
+
+                <button
+                    class="primary-button"
+                    onclick={loadProfile}>
+                    Try Again
+                </button>
+
+            </div>
+        </template>
+
+        <!-- MAIN CONTENT -->
+
+        <template lwc:else>
+
+            <div class="profile-layout">
+
+                <!-- LEFT COLUMN -->
+
+                <div class="left-column">
+
+                    <!-- PROFILE CARD -->
+
+                    <section class="profile-card">
+
+                        <!-- Decorative Cover -->
+
+                        <div class="profile-cover">
+
+                            <div class="cover-circle circle-one"></div>
+                            <div class="cover-circle circle-two"></div>
+                            <div class="cover-circle circle-three"></div>
+                            <div class="cover-circle circle-four"></div>
+
+                        </div>
+
+                        <div class="profile-card-body">
+
+                            <!-- Profile Identity -->
+
+                            <div class="profile-identity">
+
+                                <div class="profile-avatar">
+                                    {initials}
+                                </div>
+
+                                <div class="identity-details">
+
+                                    <h2>{fullName}</h2>
+
+                                    <p>ServiceHub Customer</p>
+
+                                    <template lwc:if={isActive}>
+
+                                        <div class="account-status">
+                                            <span class="status-dot"></span>
+                                            Active Account
+                                        </div>
+
+                                    </template>
+
+                                </div>
+
+                                <button
+                                    class="edit-button"
+                                    onclick={openEditModal}>
+
+                                    <lightning-icon
+                                        icon-name="utility:edit"
+                                        size="x-small">
+                                    </lightning-icon>
+
+                                    Edit Profile
+
+                                </button>
+
+                            </div>
+
+                            <div class="section-divider"></div>
+
+                            <!-- Personal Information -->
+
+                            <div class="section-heading">
+
+                                <h3>Personal Information</h3>
+
+                                <p>
+                                    Your registered account and
+                                    contact details.
+                                </p>
+
+                            </div>
+
+                            <div class="information-grid">
+
+                                <template
+                                    for:each={personalDetails}
+                                    for:item="detail">
+
+                                    <div
+                                        class="information-item"
+                                        key={detail.label}>
+
+                                        <div class="information-icon">
+
+                                            <lightning-icon
+                                                icon-name={detail.icon}
+                                                size="small">
+                                            </lightning-icon>
+
+                                        </div>
+
+                                        <div class="information-content">
+
+                                            <span class="information-label">
+                                                {detail.label}
+                                            </span>
+
+                                            <span class={detail.cssClass}>
+                                                {detail.value}
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </template>
+
+                            </div>
+
+                            <!-- Privacy Message -->
+
+                            <div class="privacy-message">
+
+                                <lightning-icon
+                                    icon-name="utility:lock"
+                                    size="x-small">
+                                </lightning-icon>
+
+                                <span>
+                                    Your personal information is
+                                    accessible according to your
+                                    account permissions.
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+                    <!-- RECENT COMPLAINTS -->
+
+                    <section class="complaints-card">
+
+                        <div class="card-heading">
+
+                            <div class="heading-content">
+
+                                <lightning-icon
+                                    icon-name="utility:record_lookup"
+                                    size="small">
+                                </lightning-icon>
+
+                                <h3>My Complaints</h3>
+
+                            </div>
+
+                            <button
+                                class="text-button"
+                                onclick={navigateToComplaints}>
+
+                                View All
+
+                                <lightning-icon
+                                    icon-name="utility:chevronright"
+                                    size="xx-small">
+                                </lightning-icon>
+
+                            </button>
+
+                        </div>
+
+                        <p class="card-description">
+                            View your recent complaints and
+                            their current status.
+                        </p>
+
+                        <template lwc:if={hasComplaints}>
+
+                            <div class="complaint-list">
+
+                                <template
+                                    for:each={recentComplaints}
+                                    for:item="complaint">
+
+                                    <div
+                                        class="complaint-row"
+                                        key={complaint.Id}>
+
+                                        <div class="complaint-icon">
+
+                                            <lightning-icon
+                                                icon-name="utility:description"
+                                                size="small">
+                                            </lightning-icon>
+
+                                        </div>
+
+                                        <div class="complaint-details">
+
+                                            <span class="case-number">
+                                                #{complaint.CaseNumber}
+                                            </span>
+
+                                            <h4>{complaint.Subject}</h4>
+
+                                            <span class="complaint-meta">
+                                                {complaint.Priority} Priority
+                                                · {complaint.formattedDate}
+                                            </span>
+
+                                        </div>
+
+                                        <span class={complaint.statusClass}>
+                                            {complaint.Status}
+                                        </span>
+
+                                    </div>
+
+                                </template>
+
+                            </div>
+
+                        </template>
+
+                        <!-- Empty State -->
+
+                        <template lwc:else>
+
+                            <div class="empty-state">
+
+                                <lightning-icon
+                                    icon-name="utility:inbox"
+                                    size="large">
+                                </lightning-icon>
+
+                                <h3>No complaints yet</h3>
+
+                                <p>
+                                    Your submitted complaints
+                                    will appear here.
+                                </p>
+
+                                <button
+                                    class="primary-button"
+                                    onclick={navigateToSubmit}>
+
+                                    Submit Complaint
+
+                                </button>
+
+                            </div>
+
+                        </template>
+
+                    </section>
+
+                </div>
+
+                <!-- RIGHT COLUMN -->
+
+                <div class="right-column">
+
+                    <!-- COMPLAINT OVERVIEW -->
+
+                    <section class="overview-card">
+
+                        <div class="card-heading">
+
+                            <div class="heading-content">
+
+                                <lightning-icon
+                                    icon-name="utility:chart"
+                                    size="small">
+                                </lightning-icon>
+
+                                <h3>Complaint Overview</h3>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Dynamic Donut Chart -->
+
+                        <div class="chart-container">
+
+                            <div
+                                class="donut-chart"
+                                style={donutStyle}
+                                role="img"
+                                aria-label={chartDescription}>
+
+                                <div class="donut-center">
+
+                                    <span class="total-count">
+                                        {totalComplaints}
+                                    </span>
+
+                                    <span class="total-label">
+                                        Total Cases
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Chart Legend -->
+
+                        <div class="chart-legend">
+
+                            <div class="legend-row">
+
+                                <span class="legend-dot new-dot"></span>
+
+                                <span class="legend-label">New</span>
+
+                                <strong>{newComplaints}</strong>
+
+                            </div>
+
+                            <div class="legend-row">
+
+                                <span class="legend-dot progress-dot"></span>
+
+                                <span class="legend-label">
+                                    In Progress
+                                </span>
+
+                                <strong>{inProgressComplaints}</strong>
+
+                            </div>
+
+                            <div class="legend-row">
+
+                                <span class="legend-dot resolved-dot"></span>
+
+                                <span class="legend-label">
+                                    Resolved
+                                </span>
+
+                                <strong>{resolvedComplaints}</strong>
+
+                            </div>
+
+                            <template lwc:if={hasOtherComplaints}>
+
+                                <div class="legend-row">
+
+                                    <span class="legend-dot other-dot"></span>
+
+                                    <span class="legend-label">
+                                        Other
+                                    </span>
+
+                                    <strong>{otherComplaints}</strong>
+
+                                </div>
+
+                            </template>
+
+                        </div>
+
+                    </section>
+
+                    <!-- QUICK ACTIONS -->
+
+                    <section class="quick-actions-card">
+
+                        <h3>Quick Actions</h3>
+
+                        <div class="quick-actions-list">
+
+                            <template
+                                for:each={quickActions}
+                                for:item="action">
+
+                                <button
+                                    class="quick-action"
+                                    key={action.id}
+                                    data-action={action.id}
+                                    onclick={handleQuickAction}>
+
+                                    <div class="action-icon">
+
+                                        <lightning-icon
+                                            icon-name={action.icon}
+                                            size="small">
+                                        </lightning-icon>
+
+                                    </div>
+
+                                    <div class="action-content">
+
+                                        <h4>{action.title}</h4>
+
+                                        <p>{action.description}</p>
+
+                                    </div>
+
+                                    <lightning-icon
+                                        class="action-arrow"
+                                        icon-name="utility:chevronright"
+                                        size="x-small">
+                                    </lightning-icon>
+
+                                </button>
+
+                            </template>
+
+                        </div>
+
+                    </section>
+
+                    <!-- SUPPORT BANNER -->
+
+                    <section class="support-banner">
+
+                        <div class="support-icon">
+
+                            <lightning-icon
+                                icon-name="utility:heart"
+                                size="medium">
+                            </lightning-icon>
+
+                        </div>
+
+                        <h3>We're here for you.</h3>
+
+                        <p>
+                            Every concern matters. We're committed
+                            to making your support experience
+                            simple, reliable and effective.
+                        </p>
+
+                        <div class="banner-divider"></div>
+
+                        <span class="support-tagline">
+                            CONNECT. RESOLVE. DELIVER.
+                        </span>
+
+                    </section>
+
+                </div>
+
+            </div>
+
+        </template>
+
+    </div>
+
+    <!-- EDIT PROFILE MODAL -->
+
+    <template lwc:if={isEditModalOpen}>
+
+        <section
+            role="dialog"
+            tabindex="-1"
+            aria-modal="true"
+            aria-labelledby="edit-profile-heading"
+            class="slds-modal slds-fade-in-open">
+
+            <div class="slds-modal__container">
+
+                <!-- Modal Header -->
+
+                <header class="modal-header">
+
+                    <div>
+
+                        <h2 id="edit-profile-heading">
+                            Edit Profile
+                        </h2>
+
+                        <p>
+                            Update your personal information.
+                        </p>
+
+                    </div>
+
+                    <button
+                        class="close-button"
+                        onclick={closeEditModal}
+                        disabled={isSaving}
+                        aria-label="Close edit profile">
+
+                        <lightning-icon
+                            icon-name="utility:close"
+                            size="small">
+                        </lightning-icon>
+
+                    </button>
+
+                </header>
+
+                <!-- Modal Body -->
+
+                <div class="slds-modal__content modal-body">
+
+                    <template lwc:if={saveError}>
+
+                        <div class="save-error" role="alert">
+                            {saveError}
+                        </div>
+
+                    </template>
+
+                    <div class="edit-form-grid">
+
+                        <lightning-input
+                            label="First Name"
+                            name="firstName"
+                            value={editData.firstName}
+                            maxlength="40"
+                            onchange={handleInputChange}>
+                        </lightning-input>
+
+                        <lightning-input
+                            label="Last Name"
+                            name="lastName"
+                            value={editData.lastName}
+                            maxlength="80"
+                            required
+                            onchange={handleInputChange}>
+                        </lightning-input>
+
+                        <lightning-input
+                            label="Phone Number"
+                            name="phone"
+                            type="tel"
+                            value={editData.phone}
+                            maxlength="40"
+                            onchange={handleInputChange}>
+                        </lightning-input>
+                       
+                        <div class="full-width">
+
+                            <lightning-textarea
+                                label="Street Address"
+                                name="street"
+                                value={editData.street}
+                                maxlength="255"
+                                onchange={handleInputChange}>
+                            </lightning-textarea>
+
+                        </div>
+
+                        <lightning-input
+                            label="City"
+                            name="city"
+                            value={editData.city}
+                            maxlength="40"
+                            onchange={handleInputChange}>
+                        </lightning-input>
+
+                        <lightning-input
+                            label="State"
+                            name="state"
+                            value={editData.state}
+                            maxlength="80"
+                            onchange={handleInputChange}>
+                        </lightning-input>
+
+                        <lightning-input
+                            label="Postal Code"
+                            name="postalCode"
+                            value={editData.postalCode}
+                            maxlength="20"
+                            onchange={handleInputChange}>
+                        </lightning-input>
+
+                        <lightning-input
+                            label="Country"
+                            name="country"
+                            value={editData.country}
+                            maxlength="80"
+                            onchange={handleInputChange}>
+                        </lightning-input>
+
+                    </div>
+
+                </div>
+
+                <!-- Modal Footer -->
+
+                <footer class="modal-footer">
+
+                    <button
+                        class="secondary-button"
+                        onclick={closeEditModal}
+                        disabled={isSaving}>
+
+                        Cancel
+
+                    </button>
+
+                    <button
+                        class="primary-button"
+                        onclick={saveProfile}
+                        disabled={isSaving}>
+
+                        {saveButtonLabel}
+
+                    </button>
+
+                </footer>
+
+            </div>
+
+        </section>
+
+        <div class="slds-backdrop slds-backdrop_open"></div>
+
+    </template>
+
+</template>

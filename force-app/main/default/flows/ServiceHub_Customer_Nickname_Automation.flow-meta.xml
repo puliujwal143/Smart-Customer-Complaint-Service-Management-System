@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>68.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <description>Assigns a meaningful nickname to newly registered ServiceHub customers.</description>
+        <name>Assign_Customer_Nickname</name>
+        <label>Assign Customer Nickname</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.CommunityNickname</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Generate_Customer_Nickname</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <description>Automatically generates meaningful customer nicknames during ServiceHub registration while preserving uniqueness.</description>
+    <environments>Default</environments>
+    <formulas>
+        <description>Generates a meaningful customer nickname while preserving a unique suffix.</description>
+        <name>Generate_Customer_Nickname</name>
+        <dataType>String</dataType>
+        <expression>IF(
+    LEN({!$Record.CommunityNickname}) &gt;= 39,
+    {!$Record.CommunityNickname},
+    LEFT(
+        TRIM({!$Record.FirstName} &amp; &quot; &quot; &amp; {!$Record.LastName}),
+        MIN(15, 39 - LEN({!$Record.CommunityNickname}))
+    )
+    &amp; &quot;_&quot;
+    &amp; {!$Record.CommunityNickname}
+)</expression>
+    </formulas>
+    <interviewLabel>ServiceHub - Customer Nickname Automation {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>ServiceHub - Customer Nickname Automation</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Assign_Customer_Nickname</targetReference>
+        </connector>
+        <filterFormula>AND(
+    {!$Record.Profile.Name} = &quot;ServiceHub Customer&quot;,
+    BEGINS({!$Record.CommunityNickname}, &quot;User&quot;),
+    ISNUMBER(
+        MID({!$Record.CommunityNickname}, 5, 1)
+    )
+)</filterFormula>
+        <object>User</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

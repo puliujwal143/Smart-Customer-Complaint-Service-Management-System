@@ -1,0 +1,40 @@
+.THIS.landing-layout {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0 !important;
+    padding: 0 !important;
+    background-color: #F5F2E9;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #05120D;
+    box-sizing: border-box;
+}
+
+.THIS .landing-content {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-sizing: border-box;
+}
+
+.THIS .landing-content .siteforceContentArea {
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+}
+
+.THIS .landing-content .comm-section-container {
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+}
+
+.THIS .landing-content .comm-section {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.THIS .landing-content .comm-layout-column {
+    margin: 0 !important;
+    padding: 0 !important;
+}

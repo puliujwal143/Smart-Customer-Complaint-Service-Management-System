@@ -1,0 +1,223 @@
+<template>
+    <div class="login-page">
+
+        <div class="login-container">
+
+            <!-- LEFT BRANDING PANEL -->
+            <section class="branding-panel">
+
+                <div class="branding-content">
+
+                    <div class="brand-name">
+                         Service<span>Hub</span>
+                    </div>
+
+                    <h1 class="brand-heading">
+                        Your concerns. Our commitment.
+                    </h1>
+
+                    <p class="brand-description">
+                        A smarter way to connect, resolve
+                        and manage your complaints.
+                    </p>
+
+                    <div class="features">
+
+                        <div class="feature">
+                            <lightning-icon
+                                icon-name="utility:record"
+                                size="small"
+                                alternative-text="Complaints"
+                                class="feature-icon">
+                            </lightning-icon>
+
+                            <span>
+                                Submit complaints effortlessly
+                            </span>
+                        </div>
+
+                        <div class="feature">
+                            <lightning-icon
+                                icon-name="utility:search"
+                                size="small"
+                                alternative-text="Tracking"
+                                class="feature-icon">
+                            </lightning-icon>
+
+                            <span>
+                                Track progress in real time
+                            </span>
+                        </div>
+
+                        <div class="feature">
+                            <lightning-icon
+                                icon-name="utility:headset"
+                                size="small"
+                                alternative-text="Support"
+                                class="feature-icon">
+                            </lightning-icon>
+
+                            <span>
+                                Dedicated customer support
+                            </span>
+                        </div>
+
+                    </div>
+
+                    <p class="brand-tagline">
+                        CONNECT. RESOLVE. DELIVER.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <!-- RIGHT LOGIN PANEL -->
+            <section class="form-panel">
+
+                <div class="form-content">
+
+                    <h2 class="welcome-heading">
+                        Welcome back!
+                    </h2>
+
+                    <p class="welcome-description">
+                        Sign in to your ServiceHub account.
+                    </p>
+
+                    <!-- ERROR MESSAGE -->
+                    <template lwc:if={errorMessage}>
+                        <div class="error-message" role="alert">
+                            {errorMessage}
+                        </div>
+                    </template>
+
+                    <form onsubmit={handleLogin}>
+
+                        <!-- USERNAME -->
+                        <div class="form-group">
+
+                            <label for="username">
+                                Username
+                            </label>
+
+                            <div class="input-wrapper">
+
+                                <lightning-icon
+                                    icon-name="utility:user"
+                                    size="x-small"
+                                    class="input-icon">
+                                </lightning-icon>
+
+                                <input
+                                    id="username"
+                                    type="text"
+                                    placeholder="Enter your username"
+                                    value={username}
+                                    onchange={handleUsernameChange}
+                                    autocomplete="username"
+                                    required
+                                />
+
+                            </div>
+
+                        </div>
+
+                        <!-- PASSWORD -->
+                        <div class="form-group">
+
+                            <label for="password">
+                                Password
+                            </label>
+
+                            <div class="input-wrapper">
+
+                                <lightning-icon
+                                    icon-name="utility:lock"
+                                    size="x-small"
+                                    class="input-icon">
+                                </lightning-icon>
+
+                                <input
+                                    id="password"
+                                    type="password"
+                                    placeholder="Enter your password"
+                                    value={password}
+                                    onchange={handlePasswordChange}
+                                    autocomplete="current-password"
+                                    required
+                                />
+
+                            </div>
+
+                        </div>
+
+                        <!-- FORGOT PASSWORD -->
+                        <div class="forgot-password">
+                            <a href={forgotPasswordUrl}>
+                                Forgot Password?
+                            </a>
+                        </div>
+
+                        <!-- SIGN IN BUTTON -->
+                        <button
+                            type="submit"
+                            class="signin-button"
+                            disabled={isLoading}>
+
+                            <template lwc:if={isLoading}>
+                                Signing in...
+                            </template>
+
+                            <template lwc:else>
+                                Sign In
+                            </template>
+
+                        </button>
+
+                    </form>
+
+                    <!-- DIVIDER -->
+                    <div class="form-divider"></div>
+
+                    <!-- REGISTRATION -->
+                    <p class="register-text">
+                        New to ServiceHub?
+                    </p>
+
+                    <a
+                        href={registerUrl}
+                        class="register-button">
+
+                        Create an Account
+
+                    </a>
+
+                    <!-- SECURITY MESSAGE -->
+                    <div class="security-message">
+
+                        <lightning-icon
+                            icon-name="utility:shield"
+                            size="x-small"
+                            class="security-icon">
+                        </lightning-icon>
+
+                        <span>
+                            Secure Customer Portal
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="login-footer">
+            © 2026 ServiceHub. All rights reserved.
+        </footer>
+
+    </div>
+</template>

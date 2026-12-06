@@ -1,0 +1,68 @@
+{
+  "appPageId" : "5a6e06ee-b88b-4bfc-8bb0-6d78106585bd",
+  "componentName" : "siteforce:dynamicLayout",
+  "dataProviders" : [ ],
+  "id" : "bc5007f6-bda3-4e82-a387-2a3bfd79af15",
+  "label" : "My Complaints",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0)",
+        "backgroundOverlay" : "rgba(0,0,0,0.5)",
+        "contentAreaWidth" : 100,
+        "sectionConfig" : {
+          "UUID" : "eb4c836b-b8ff-4b3a-9cec-21d3ca53529c",
+          "columns" : [ {
+            "UUID" : "8c140d35-d413-4fa2-a8c7-c2ee466778ce",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "12",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 300
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "eb4c836b-b8ff-4b3a-9cec-21d3ca53529c",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : { },
+          "componentName" : "c:serviceHubMyComplaints",
+          "id" : "24a5149f-fc6f-411d-a3bf-e353fb6a60c8",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "8c140d35-d413-4fa2-a8c7-c2ee466778ce",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "cc64eafe-8fcb-4fbd-bcde-72e7e4c43b07",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "My Complaints"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "59aa1f48-f17b-461c-afe3-a37b0179c567",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "d26a017b-77b0-4836-a6b8-2278d4ee2667",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "XE1i3BI7cR1wtDVBNRsv74gGbqwxGy",
+  "type" : "view",
+  "viewType" : "custom-my-complaints"
+}

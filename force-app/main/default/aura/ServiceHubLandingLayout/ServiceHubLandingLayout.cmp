@@ -1,0 +1,12 @@
+<aura:component implements="forceCommunity:themeLayout"
+                access="global">
+
+    <div class="landing-layout">
+
+        <div class="landing-content">
+            {!v.body}
+        </div>
+
+    </div>
+
+</aura:component>

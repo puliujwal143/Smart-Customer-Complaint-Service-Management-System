@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <accessMappings>
+        <accessLevel>Read</accessLevel>
+        <object>Case</object>
+        <objectField>Contact</objectField>
+        <userField>Contact</userField>
+    </accessMappings>
+    <description>Allows ServiceHub customers to view complaints associated with their own contact records.</description>
+    <name>ServiceHub Customer Access</name>
+    <profiles>servicehub customer</profiles>
+</SharingSet>

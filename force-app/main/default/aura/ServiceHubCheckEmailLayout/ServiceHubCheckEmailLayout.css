@@ -1,0 +1,347 @@
+/* Main Page Layout */
+
+.THIS {
+    width: 100% !important;
+    min-height: 100vh;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 16px 20px !important;
+    background: #F5F2E9;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box !important;
+}
+
+/* Main Container */
+
+.THIS .check-email-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100% !important;
+    max-width: 1000px !important;
+    min-height: 520px;
+    margin: 0 auto !important;
+    align-self: center !important;
+    background: #FFFFFF;
+    border: 1px solid #DEDCD2;
+    border-radius: 20px;
+    padding: 12px;
+    box-shadow: 0 12px 40px rgba(5, 18, 13, 0.10);
+    box-sizing: border-box;
+}
+
+/* Left Branding Panel */
+
+.THIS .branding-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(145deg, #05120D, #24362B);
+    color: #FFFFFF;
+    padding: 28px 30px;
+    border-radius: 15px;
+    box-sizing: border-box;
+}
+
+.THIS .brand-name {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 24px;
+    color: #FFFFFF;
+}
+
+.THIS .brand-name span {
+    color: #D9A54C;
+}
+
+.THIS .brand-heading {
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: #FFFFFF;
+    margin-bottom: 18px;
+}
+
+.THIS .brand-description {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #C5C9BE;
+    margin-bottom: 26px;
+}
+
+/* Branding Features */
+
+.THIS .features {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.THIS .feature-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    font-size: 14px;
+    color: #FFFFFF;
+}
+
+.THIS .feature-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+    background: rgba(217, 165, 76, 0.15);
+    color: #D9A54C;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.THIS .brand-tagline {
+    margin-top: 30px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    color: #D9A54C;
+}
+
+/* Right Confirmation Panel */
+
+.THIS .confirmation-panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    padding: 28px 30px;
+    background: #FFFFFF;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* Email Icon */
+
+.THIS .email-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 76px;
+    height: 76px;
+    background: #E5E5D8;
+    border: 1px solid #DEDCD2;
+    border-radius: 50%;
+    margin-bottom: 22px;
+
+    --slds-c-icon-color-foreground-default: #995F02;
+    --sds-c-icon-color-foreground-default: #995F02;
+}
+
+.THIS .email-icon svg {
+    fill: #995F02;
+}
+
+/* Heading and Description */
+
+.THIS .welcome-heading {
+    font-size: 30px;
+    font-weight: 700;
+    color: #05120D;
+    line-height: 1.3;
+    margin-bottom: 12px;
+}
+
+.THIS .welcome-description {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #626552;
+    margin-bottom: 22px;
+}
+
+/* Email Help Box */
+
+.THIS .help-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 22px;
+    background: #F5F2E9;
+    border: 1px solid #DEDCD2;
+    border-radius: 10px;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+.THIS .help-icon {
+    flex-shrink: 0;
+
+    --slds-c-icon-color-foreground-default: #995F02;
+    --sds-c-icon-color-foreground-default: #995F02;
+}
+
+.THIS .help-icon svg {
+    fill: #995F02;
+}
+
+.THIS .help-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.THIS .help-heading {
+    font-size: 14px;
+    font-weight: 700;
+    color: #05120D;
+    margin-bottom: 6px;
+}
+
+.THIS .help-description {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #626552;
+}
+
+/* Existing Salesforce Content */
+
+.THIS .confirmation-content {
+    width: 100%;
+    min-width: 0;
+    text-align: center;
+}
+
+.THIS .confirmation-content .comm-content-header:empty {
+    display: none !important;
+}
+
+.THIS .confirmation-content .contentRegion {
+    padding: 0 !important;
+}
+
+/* Back to Sign In Button */
+
+.THIS .confirmation-content a {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+
+    width: 100% !important;
+    min-height: 48px;
+    padding: 12px 16px !important;
+
+    background: #995F02 !important;
+    color: #FFFFFF !important;
+
+    border: 1px solid #995F02;
+    border-radius: 8px;
+
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    text-decoration: none !important;
+
+    box-sizing: border-box;
+    transition: background 0.2s ease;
+}
+
+.THIS .confirmation-content a span {
+    color: #FFFFFF !important;
+}
+
+.THIS .confirmation-content a:hover {
+    background: #7D4D02 !important;
+    border-color: #7D4D02;
+    color: #FFFFFF !important;
+}
+
+.THIS .confirmation-content a:focus-visible {
+    outline: 2px solid #995F02;
+    outline-offset: 3px;
+}
+
+.THIS .confirmation-content p {
+    margin: 0 !important;
+}
+
+/* Security Message */
+
+.THIS .security-message {
+    text-align: center;
+    color: #626552;
+    font-size: 12px;
+    margin-top: 18px;
+}
+
+/* Copyright Footer */
+
+.THIS .check-email-footer {
+    width: 100%;
+    text-align: center;
+    color: #626552;
+    font-size: 12px;
+    padding-top: 12px;
+}
+
+/* Mobile Responsive Layout */
+
+@media screen and (max-width: 768px) {
+
+    .THIS {
+        padding: 12px !important;
+        justify-content: flex-start !important;
+    }
+
+    .THIS .check-email-container {
+        grid-template-columns: 1fr;
+        max-width: 500px !important;
+        min-height: auto;
+        padding: 10px;
+        border-radius: 15px;
+    }
+
+    .THIS .branding-panel {
+        padding: 24px;
+    }
+
+    .THIS .brand-name {
+        font-size: 27px;
+        margin-bottom: 18px;
+    }
+
+    .THIS .brand-heading {
+        font-size: 26px;
+    }
+
+    .THIS .brand-description {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    .THIS .features {
+        gap: 12px;
+    }
+
+    .THIS .brand-tagline {
+        margin-top: 22px;
+    }
+
+    .THIS .confirmation-panel {
+        padding: 24px 20px;
+    }
+
+    .THIS .welcome-heading {
+        font-size: 26px;
+    }
+
+    .THIS .email-icon {
+        width: 64px;
+        height: 64px;
+    }
+
+    .THIS .check-email-footer {
+        font-size: 11px;
+    }
+}

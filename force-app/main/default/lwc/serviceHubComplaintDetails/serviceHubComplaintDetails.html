@@ -1,0 +1,165 @@
+<template>
+
+    <div class="complaint-details">
+
+        <!-- Success Header -->
+
+        <div class="success-header">
+
+            <div class="success-icon">
+                <lightning-icon
+                    icon-name="utility:check"
+                    size="medium"
+                    alternative-text="Success">
+                </lightning-icon>
+            </div>
+
+            <h1 class="success-heading">
+                Complaint Found Successfully
+            </h1>
+
+            <p class="success-description">
+                Here are the current details and progress
+                of your complaint.
+            </p>
+
+        </div>
+
+        <!-- Complaint Information Card -->
+
+        <div class="complaint-card">
+
+            <!-- Card Header -->
+
+            <div class="card-header">
+
+                <lightning-icon
+                    icon-name="utility:record"
+                    size="small"
+                    alternative-text="Complaint information"
+                    class="header-icon">
+                </lightning-icon>
+
+                <h2>Complaint Information</h2>
+
+            </div>
+
+            <!-- Card Body -->
+
+            <div class="card-body">
+
+                <!-- Complaint Number and Date -->
+
+                <div class="details-grid">
+
+                    <div class="detail-item">
+
+                        <span class="detail-label">
+                            Complaint Number
+                        </span>
+
+                        <span class="complaint-number">
+                            {formattedComplaintNumber}
+                        </span>
+
+                    </div>
+
+                    <div class="detail-item">
+
+                        <span class="detail-label">
+                            Date Submitted
+                        </span>
+
+                        <span class="detail-value">
+                            {formattedDate}
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="divider"></div>
+
+                <!-- Subject -->
+
+                <div class="detail-item">
+
+                    <span class="detail-label">
+                        Subject
+                    </span>
+
+                    <span class="subject-value">
+                        {displaySubject}
+                    </span>
+
+                </div>
+
+                <!-- Description -->
+
+                <div class="detail-item description-section">
+
+                    <span class="detail-label">
+                        Description
+                    </span>
+
+                    <div class="description-box">
+                        {displayDescription}
+                    </div>
+
+                </div>
+
+                <div class="divider"></div>
+
+                <!-- Status and Priority -->
+
+                <div class="details-grid">
+
+                    <div class="detail-item">
+
+                        <span class="detail-label">
+                            Current Status
+                        </span>
+
+                        <div class="badge-wrapper">
+
+                            <span class={statusClass}>
+                                <span class="badge-dot"></span>
+                                {displayStatus}
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="detail-item">
+
+                        <span class="detail-label">
+                            Priority
+                        </span>
+
+                        <div class="badge-wrapper">
+
+                            <span class={priorityClass}>
+                                <span class="badge-dot"></span>
+                                {displayPriority}
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ServiceHub Tagline -->
+
+        <div class="brand-tagline">
+            Your concerns. Our commitment.
+        </div>
+
+    </div>
+
+</template>

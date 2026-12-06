@@ -1,0 +1,101 @@
+{
+  "appPageId" : "5a6e06ee-b88b-4bfc-8bb0-6d78106585bd",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "3414bb04-0103-4d83-9b72-b9acfc3137ad",
+  "label" : "Home",
+  "regions" : [ {
+    "id" : "31926f80-e410-4489-9b45-1f19656bf2ac",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "richTextValue" : "<div style=\"font-family: Arial, sans-serif; padding: 8px;\">\n\n    <h2 style=\"color: #032D60; font-size: 24px; font-weight: bold; margin: 0 0 18px 0;\">\n        Quick Links\n    </h2>\n\n    <!-- My Complaints -->\n    <a href=\"/ServiceHub/s/case/Case/00Bbm00001K0PNREA3\"\n       class=\"sh-quick-card\"\n       style=\"display: block; text-decoration: none; background: #F5F9FF; border: 1px solid #D5E3F2; border-radius: 10px; padding: 16px; margin-bottom: 12px;\">\n\n        <div style=\"display: flex; align-items: center; gap: 12px;\">\n\n            <div style=\"background: #E1EDFC; border-radius: 8px; padding: 12px; font-size: 23px;\">\n                📋\n            </div>\n\n            <div style=\"flex: 1;\">\n                <div style=\"color: #032D60; font-size: 16px; font-weight: bold;\">\n                    My Complaints\n                </div>\n                <div style=\"color: #64748B; font-size: 12px; margin-top: 5px;\">\n                    View your submitted complaints\n                </div>\n            </div>\n\n            <span style=\"color: #0070D2; font-size: 25px;\">›</span>\n\n        </div>\n    </a>\n\n    <!-- Track Complaint -->\n    <a href=\"/ServiceHub/s/track-complaint\"\n   class=\"sh-quick-card\"\n   style=\"display: block; text-decoration: none; background: #F5F9FF; border: 1px solid #D5E3F2; border-radius: 10px; padding: 16px; margin-bottom: 12px;\">\n\n    <div style=\"display: flex; align-items: center; gap: 12px;\">\n\n        <div style=\"background: #E1EDFC; border-radius: 8px; padding: 12px; font-size: 23px;\">\n            🔍\n        </div>\n\n        <div style=\"flex: 1;\">\n            <div style=\"color: #032D60; font-size: 16px; font-weight: bold;\">\n                Track Complaint\n            </div>\n            <div style=\"color: #64748B; font-size: 12px; margin-top: 5px;\">\n                Check your complaint status\n            </div>\n        </div>\n\n        <span style=\"color: #0070D2; font-size: 25px;\">›</span>\n\n    </div>\n</a>\n\n    <!-- Frequently Asked Questions -->\n<a href=\"/ServiceHub/s/faq\"\n   class=\"sh-quick-card\"\n   style=\"display: block; text-decoration: none; background: #F5F9FF; border: 1px solid #D5E3F2; border-radius: 10px; padding: 16px; margin-bottom: 12px;\">\n\n    <div style=\"display: flex; align-items: center; gap: 12px;\">\n\n        <div style=\"background: #E1EDFC; border-radius: 8px; padding: 12px; font-size: 23px;\">\n            ❓\n        </div>\n\n        <div style=\"flex: 1;\">\n            <div style=\"color: #032D60; font-size: 16px; font-weight: bold;\">\n                Frequently Asked Questions\n            </div>\n            <div style=\"color: #64748B; font-size: 12px; margin-top: 5px;\">\n                Find answers to common questions\n            </div>\n        </div>\n\n        <span style=\"color: #0070D2; font-size: 25px;\">›</span>\n\n    </div>\n</a>\n\n<!-- Contact Support -->\n<a href=\"/ServiceHub/s/contactsupport\"\n   class=\"sh-quick-card\"\n   style=\"display: block; text-decoration: none; background: #F5F9FF; border: 1px solid #D5E3F2; border-radius: 10px; padding: 16px; margin-bottom: 12px;\">\n\n    <div style=\"display: flex; align-items: center; gap: 12px;\">\n\n        <div style=\"background: #E1EDFC; border-radius: 8px; padding: 12px; font-size: 23px;\">\n            🎧\n        </div>\n\n        <div style=\"flex: 1;\">\n            <div style=\"color: #032D60; font-size: 16px; font-weight: bold;\">\n                Contact Support\n            </div>\n\n            <div style=\"color: #64748B; font-size: 12px; margin-top: 5px;\">\n                Get assistance from our team\n            </div>\n        </div>\n\n        <span style=\"color: #0070D2; font-size: 25px;\">›</span>\n\n    </div>\n\n</a>"
+      },
+      "componentName" : "forceCommunity:htmlBlock",
+      "id" : "78cd24fa-0aa6-475a-9397-5b2b8978912c",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "980f166f-2d1e-465c-915b-3430515b05e2",
+    "regionName" : "featured",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:serviceHubHome",
+      "id" : "26e92c40-3425-4174-aa04-cad8f27bbf73",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "d9f15632-0f53-48ef-9bd5-014668cc6a48",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "channel" : "DefaultChannel",
+        "title" : ""
+      },
+      "componentName" : "forceCommunity:recommendations",
+      "id" : "3f2516ad-872c-4e93-8c63-a32688c7ddbb",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "richTextValue" : "<p><strong style=\"color: rgb(0, 71, 178); font-size: 22px;\">Need Help?</strong></p><p><span style=\"font-size: 14px;\">Our support team is here to assist you.</span></p><p><span style=\"font-size: 14px;\">Submit your complaint and track its progress through ServiceHub.</span></p><p><strong style=\"color: rgb(0, 71, 178); font-size: 14px;\">Your concerns. Our commitment.</strong></p>"
+      },
+      "componentName" : "forceCommunity:richTextInline",
+      "id" : "f3a370ac-a8d9-431f-9cd9-7f932ee34b95",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "display" : "LEVELS_POINTS",
+        "excludeInternalUsers" : false,
+        "knowledgeLabel" : "Knows about",
+        "numberOfUsers" : 5,
+        "showContextUser" : false,
+        "showTooltip" : false,
+        "showUserRank" : false,
+        "title" : "Leaderboard",
+        "tooltipText" : "Earn points and climb to new levels when you contribute in the experience!"
+      },
+      "componentName" : "forceCommunity:reputationLeaderboard42",
+      "id" : "f0104338-3be2-43d2-adb9-b82469567e7b",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "27ccfffa-ec6b-4dbf-9e3a-3a769b1a5478",
+    "regionName" : "sidebar",
+    "type" : "region"
+  }, {
+    "id" : "15ff33ce-56c9-4c7e-98a6-2a839f5432b9",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Home"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "344c0378-96ba-49cc-92bf-78f1863a68cc",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "c2fa25ea-a55f-4711-b1d9-67606753ba23",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "XE1i3BI7cR1wtDVBNRsv74gGbqwxGy",
+  "type" : "view",
+  "viewType" : "home"
+}

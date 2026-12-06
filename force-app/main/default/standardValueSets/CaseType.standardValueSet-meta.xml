@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>Technical Issue</fullName>
+        <default>false</default>
+        <label>Technical Issue</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Payment &amp; Billing Issue</fullName>
+        <default>false</default>
+        <label>Payment &amp; Billing Issue</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Product Issue</fullName>
+        <default>false</default>
+        <label>Product Issue</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Delivery Issue</fullName>
+        <default>false</default>
+        <label>Delivery Issue</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Service Issue</fullName>
+        <default>false</default>
+        <label>Service Issue</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Refund &amp; Return</fullName>
+        <default>false</default>
+        <label>Refund &amp; Return</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Other</fullName>
+        <default>false</default>
+        <label>Other</label>
+    </standardValue>
+</StandardValueSet>

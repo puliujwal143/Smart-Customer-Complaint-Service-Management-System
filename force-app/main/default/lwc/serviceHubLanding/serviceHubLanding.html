@@ -1,0 +1,225 @@
+<template>
+    <div class="landing-page">
+
+        <!-- NAVIGATION BAR -->
+        <header class="navbar">
+            <div class="nav-container">
+
+                <a class="brand" href="#home" onclick={scrollToSection}>
+                    Service<span>Hub</span>
+                </a>
+
+                <nav class="nav-links">
+                    <a href="#home" onclick={scrollToSection}>Home</a>
+                    <a href="#features" onclick={scrollToSection}>Features</a>
+                    <a href="#how-it-works" onclick={scrollToSection}>How It Works</a>
+                    <a href="#faq" onclick={scrollToSection}>FAQ</a>
+                </nav>
+
+                <div class="nav-actions">
+                    <a class="btn btn-nav-login" href={loginUrl}>
+                        Login
+                    </a>
+                    <a class="btn btn-primary" href={registerUrl}>
+                        Get Started
+                    </a>
+                </div>
+
+            </div>
+        </header>
+
+        <!-- HERO SECTION -->
+        <section class="hero" data-section="home">
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    SMART CUSTOMER COMPLAINT PORTAL
+                    <span class="eyebrow-line"></span>
+                </div>
+
+                <h1>
+                    Log, Track and Resolve
+                    Your Complaints <span>Easily</span>
+                </h1>
+
+                <p class="hero-description">
+                    A unified platform to raise complaints,
+                    track their progress and get timely support
+                    from our dedicated team.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a class="btn btn-primary btn-large"
+                       href={registerUrl}>
+                        Get Started
+                        <span class="arrow">&#8594;</span>
+                    </a>
+
+                    <a class="btn btn-outline btn-large"
+                       href={loginUrl}>
+                        Login to Portal
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <template lwc:if={heroImage}>
+                    <img src={resolvedHeroImage}
+                         alt="ServiceHub customer support workspace"
+                         class="hero-image"/>
+                </template>
+
+                <template lwc:else>
+                    <div class="hero-placeholder">
+                        <img src={logoUrl}
+                             alt="ServiceHub"
+                             class="placeholder-logo"/>
+                    </div>
+                </template>
+
+            </div>
+
+        </section>
+
+        <!-- FEATURES -->
+        <section class="features" data-section="features">
+
+            <div class="features-container">
+
+                <template for:each={features} for:item="feature">
+
+                    <article class="feature-item" key={feature.title}>
+
+                        <div class="feature-icon">
+                            <lightning-icon
+                                icon-name={feature.icon}
+                                size="medium"
+                                alternative-text={feature.title}>
+                            </lightning-icon>
+                        </div>
+
+                        <div class="feature-text">
+                            <h3>{feature.title}</h3>
+                            <p>{feature.description}</p>
+                        </div>
+
+                    </article>
+
+                </template>
+
+            </div>
+
+        </section>
+
+        <!-- HOW IT WORKS -->
+        <section class="workflow-section"
+                 data-section="how-it-works">
+
+            <div class="workflow-container">
+
+                <div class="section-heading">
+                    <span></span>
+                    <h2>How It Works?</h2>
+                    <span></span>
+                </div>
+
+                <div class="workflow-grid">
+
+                    <template for:each={steps} for:item="step">
+
+                        <article class="workflow-step"
+                                 key={step.number}>
+
+                            <div class="step-icon">
+                                <lightning-icon
+                                    icon-name={step.icon}
+                                    size="medium"
+                                    alternative-text={step.title}>
+                                </lightning-icon>
+                            </div>
+
+                            <div class="step-content">
+                                <h3>{step.number}. {step.title}</h3>
+                                <p>{step.description}</p>
+                            </div>
+
+                            <template lwc:if={step.connector}>
+                                <span class="step-connector"></span>
+                            </template>
+
+                        </article>
+
+                    </template>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FAQ SECTION -->
+        <section class="faq-section" data-section="faq">
+
+            <div class="section-heading">
+                <span></span>
+                <h2>Frequently Asked Questions</h2>
+                <span></span>
+            </div>
+
+            <div class="faq-container">
+
+                <template for:each={faqs} for:item="faq">
+
+                    <details class="faq-item" key={faq.question}>
+                        <summary>{faq.question}</summary>
+                        <p>{faq.answer}</p>
+                    </details>
+
+                </template>
+
+            </div>
+
+        </section>
+
+        <!-- CALL TO ACTION -->
+        <section class="cta-section">
+
+            <h2>Ready for a Better Support Experience?</h2>
+
+            <p>
+                Create your account and manage your complaints
+                in one convenient place.
+            </p>
+
+            <a class="btn btn-primary btn-large"
+               href={registerUrl}>
+                Create Your Account
+                <span class="arrow">&#8594;</span>
+            </a>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <div class="footer-brand">
+                Service<span>Hub</span>
+            </div>
+
+            <p>Simplifying Support. Delivering Solutions.</p>
+
+            <div class="footer-divider"></div>
+
+            <p class="copyright">
+                &copy; 2026 ServiceHub. All rights reserved.
+            </p>
+
+        </footer>
+
+    </div>
+</template>

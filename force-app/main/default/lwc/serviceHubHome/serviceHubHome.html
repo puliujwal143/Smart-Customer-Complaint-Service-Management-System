@@ -1,0 +1,303 @@
+<template>
+    <div class="home-page">
+
+        <!-- Welcome Section -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <div class="welcome-label">
+                    Welcome Back,
+                </div>
+
+                <h1 class="customer-name">
+                    {customerName}
+                </h1>
+
+                <p class="hero-description">
+                    Manage your complaints, track their progress,
+                    and get support — all in one place.
+                </p>
+
+                <div class="hero-actions">
+                    <button class="primary-button"
+                            onclick={handleSubmitComplaint}>
+                        <lightning-icon
+                            icon-name="utility:add"
+                            size="small">
+                        </lightning-icon>
+                        Submit a Complaint
+                    </button>
+
+                    <button class="secondary-button"
+                            onclick={handleTrackComplaint}>
+                        <lightning-icon
+                            icon-name="utility:search"
+                            size="small">
+                        </lightning-icon>
+                        Track Complaint
+                    </button>
+                </div>
+            </div>
+
+           <div class="hero-visual">
+
+    <div class="brand-orbit">
+
+        <!-- Circular Background -->
+        <div class="orbit-background"></div>
+
+        <!-- Decorative Rings -->
+        <div class="orbit-ring-inner"></div>
+        <div class="orbit-ring-outer"></div>
+
+        <!-- Decorative Dots -->
+        <span class="orbit-dot dot-gold"></span>
+        <span class="orbit-dot dot-olive"></span>
+        <span class="orbit-dot dot-small"></span>
+
+        <!-- Existing ServiceHub Logo -->
+        <img src={heroImage}
+             alt="ServiceHub Customer Support Portal"
+             class="hero-image"/>
+
+        <!-- Customer Support Icon -->
+        <div class="floating-icon support-icon"
+             aria-hidden="true">
+            <lightning-icon
+                icon-name="utility:call"
+                size="small">
+            </lightning-icon>
+        </div>
+
+        <!-- Complaint Document Icon -->
+        <div class="floating-icon document-icon"
+             aria-hidden="true">
+            <lightning-icon
+                icon-name="utility:file"
+                size="small">
+            </lightning-icon>
+        </div>
+
+        <!-- Resolution Icon -->
+        <div class="floating-icon resolution-icon"
+             aria-hidden="true">
+            <lightning-icon
+                icon-name="utility:success"
+                size="small">
+            </lightning-icon>
+        </div>
+
+    </div>
+
+</div>
+        </section>
+
+        <!-- Quick Actions -->
+        <section class="quick-actions-section">
+
+            <h2 class="section-heading">
+                <lightning-icon
+                    icon-name="utility:apps"
+                    size="small">
+                </lightning-icon>
+                Quick Actions
+            </h2>
+
+            <div class="quick-actions-grid">
+
+                <template for:each={quickActions}
+                          for:item="action">
+
+                    <button key={action.id}
+                            class="action-card"
+                            data-id={action.id}
+                            onclick={handleQuickAction}>
+
+                        <div class="action-icon">
+                            <lightning-icon
+                                icon-name={action.icon}
+                                size="medium">
+                            </lightning-icon>
+                        </div>
+
+                        <div class="action-content">
+                            <h3>{action.title}</h3>
+                            <p>{action.description}</p>
+                        </div>
+
+                        <lightning-icon
+                            icon-name="utility:chevronright"
+                            size="x-small"
+                            class="action-arrow">
+                        </lightning-icon>
+
+                    </button>
+
+                </template>
+            </div>
+        </section>
+
+        <!-- Dashboard Section -->
+        <section class="dashboard-grid">
+
+            <!-- Complaint Overview -->
+            <div class="dashboard-panel">
+
+                <h2 class="section-heading">
+                    <lightning-icon
+                        icon-name="utility:chart"
+                        size="small">
+                    </lightning-icon>
+                    Your Complaints Overview
+                </h2>
+
+                <div class="statistics-grid">
+
+                    <div class="stat-card total-card">
+                        <lightning-icon
+                            icon-name="utility:record_lookup"
+                            size="medium">
+                        </lightning-icon>
+
+                        <div>
+                            <span class="stat-number">
+                                {totalComplaints}
+                            </span>
+                            <span class="stat-label">
+                                Total Complaints
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card progress-card">
+                        <lightning-icon
+                            icon-name="utility:refresh"
+                            size="medium">
+                        </lightning-icon>
+
+                        <div>
+                            <span class="stat-number">
+                                {inProgressComplaints}
+                            </span>
+                            <span class="stat-label">
+                                In Progress
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card resolved-card">
+                        <lightning-icon
+                            icon-name="utility:success"
+                            size="medium">
+                        </lightning-icon>
+
+                        <div>
+                            <span class="stat-number">
+                                {resolvedComplaints}
+                            </span>
+                            <span class="stat-label">
+                                Resolved
+                            </span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Recent Complaints -->
+            <div class="dashboard-panel">
+
+                <div class="panel-header">
+
+                    <h2 class="section-heading">
+                        <lightning-icon
+                            icon-name="utility:clock"
+                            size="small">
+                        </lightning-icon>
+                        Recent Complaints
+                    </h2>
+
+                    <button class="view-all-button"
+                            onclick={handleViewAll}>
+                        View All
+                        <lightning-icon
+                            icon-name="utility:forward"
+                            size="xx-small">
+                        </lightning-icon>
+                    </button>
+
+                </div>
+
+                <template lwc:if={isLoading}>
+                    <div class="loading-container">
+                        <lightning-spinner
+                            alternative-text="Loading complaints"
+                            size="small">
+                        </lightning-spinner>
+                    </div>
+                </template>
+
+                <template lwc:elseif={hasError}>
+                    <div class="empty-state">
+                        <p>Unable to load complaints.</p>
+                        <p>Please try again later.</p>
+                    </div>
+                </template>
+
+                <template lwc:elseif={hasComplaints}>
+
+                    <div class="complaint-list">
+
+                        <template for:each={recentComplaints}
+                                  for:item="complaint">
+
+                            <div key={complaint.Id}
+                                 class="complaint-row">
+
+                                <span class="case-number">
+                                    #{complaint.CaseNumber}
+                                </span>
+
+                                <span class="case-subject">
+                                    {complaint.Subject}
+                                </span>
+
+                                <span class="case-date">
+                                    {complaint.formattedDate}
+                                </span>
+
+                                <span class={complaint.statusClass}>
+                                    {complaint.Status}
+                                </span>
+
+                            </div>
+
+                        </template>
+
+                    </div>
+                </template>
+
+                <template lwc:else>
+                    <div class="empty-state">
+                        <lightning-icon
+                            icon-name="utility:inbox"
+                            size="large">
+                        </lightning-icon>
+
+                        <h3>No complaints yet</h3>
+
+                        <p>
+                            Your submitted complaints will
+                            appear here.
+                        </p>
+                    </div>
+                </template>
+
+            </div>
+
+        </section>
+
+        <!-- Bottom Decoration -->
+        <div class="bottom-decoration"></div>
+
+    </div>
+</template>
